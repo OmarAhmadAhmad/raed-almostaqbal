@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "musab",
+      "name": "مصعب بن عمير",
+      "value": "الثبات",
+      "file": "stories-01.json",
+      "status": "draft"
+    }
+  ]
+}
