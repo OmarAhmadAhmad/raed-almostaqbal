@@ -19,3 +19,12 @@ html[data-theme=dark]{--bg:#151c1b;--surface:#1d2725;--surface-2:#26332f;--ink:#
 .site-footer{border-top:1px solid var(--line);padding:22px clamp(18px,4vw,58px);display:flex;justify-content:space-between;gap:15px;color:var(--muted);font-size:10px}
 @media(max-width:780px){.site-header{align-items:flex-start;padding:13px 16px}.brand-text strong{font-size:15px}.brand-mark{width:40px;height:40px}.header-tools{gap:7px}.search-box{order:3;width:100%;min-width:0;flex-basis:100%}.level-filter{order:2}.library-intro{align-items:flex-start}.story-count{display:none}.library-view{padding-top:27px}.story-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card-body{padding:12px}.card-body h2{font-size:21px}.card-subtitle{font-size:10px}.cover-fallback .initial{font-size:50px}.open-btn{padding:7px 9px;font-size:9px}.reader-toolbar{top:105px;flex-wrap:wrap}.reader-title-mini{order:3;flex-basis:100%}.reader-actions{margin-right:auto}.reader-shell{border-radius:17px}.chapter p{line-height:2}.site-footer{flex-direction:column}}
 @media(max-width:390px){.story-grid{grid-template-columns:1fr}.card-subtitle{min-height:auto}}
+/* Favorites */
+.fav-btn{position:absolute;top:10px;left:10px;z-index:3;width:34px;height:34px;border:1px solid rgba(255,255,255,.35);background:rgba(20,30,28,.22);backdrop-filter:blur(8px);color:#fff;border-radius:50%;cursor:pointer;display:grid;place-items:center;font-size:19px;line-height:1;transition:.2s}
+.fav-btn:hover{transform:scale(1.08);background:rgba(20,30,28,.4)}
+.fav-btn.is-fav{background:#fff7e8;color:#a85b57;border-color:#fff7e8}
+.fav-reader{color:#a85b57;font-size:18px;line-height:1}
+.fav-reader.is-fav{background:#f5dede;border-color:#dfb2b2}
+html[data-theme="dark"] .fav-reader.is-fav{background:#4d2f32;border-color:#7b4a4f;color:#f3b7b7}
+.card-body h2{padding-left:0}
+@media(max-width:780px){.fav-btn{width:30px;height:30px;top:7px;left:7px;font-size:16px}}

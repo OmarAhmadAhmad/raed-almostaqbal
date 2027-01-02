@@ -25,6 +25,7 @@
       <button class="filter-btn is-active" data-filter="all">الكل</button>
       <button class="filter-btn" data-filter="primary">ابتدائي</button>
       <button class="filter-btn" data-filter="secondary">ثانوي</button>
+      <button class="filter-btn" data-filter="favorites">المفضلة</button>
     </div>
     <button id="themeToggle" class="icon-btn" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الليلي">
       <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -47,7 +48,7 @@
       <div class="reader-title-mini" id="readerTitleMini"></div>
       <div class="reader-actions">
         <div class="level-switch" id="levelSwitch" role="group" aria-label="مستوى القراءة"></div>
-        <div class="font-controls" role="group" aria-label="حجم الخط"><button id="fontDown" class="tool-btn" type="button" aria-label="تصغير الخط">أ−</button><button id="fontUp" class="tool-btn" type="button" aria-label="تكبير الخط">أ+</button></div>
+        <button id="readerFav" class="tool-btn fav-reader" type="button" aria-label="إضافة إلى المفضلة" title="إضافة إلى المفضلة">♡</button><div class="font-controls" role="group" aria-label="حجم الخط"><button id="fontDown" class="tool-btn" type="button" aria-label="تصغير الخط">أ−</button><button id="fontUp" class="tool-btn" type="button" aria-label="تكبير الخط">أ+</button></div>
       </div>
     </div>
     <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
