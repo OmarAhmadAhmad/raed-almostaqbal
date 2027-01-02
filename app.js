@@ -1,7 +1,8 @@
 'use strict';
 const $ = id => document.getElementById(id);
-const app = $('app'), toc = $('toc'), bar = $('progress');
-let library = [], current = null, timer = 0, visit = 0;
+const app = $('app'), tocBtn = $('toc-btn'), bar = $('progress');
+const LABELS = { primary: 'ابتدائي', secondary: 'ثانوي' };
+let stories = [], current = null, timer = 0, visit = 0;
 
 /* التخزين قد يكون ممنوعًا في التصفح الخاص */
 const store = {
@@ -16,26 +17,20 @@ function el(tag, attrs = {}, ...children) {
   return node;
 }
 
-async function load(path) {
-  const res = await fetch(path, { cache: 'no-cache' });
-  if (!res.ok) throw new Error(path + ' ' + res.status);
-  return res.json();
-}
-
 /* المظهر وحجم الخط */
 function setTheme(t) {
   document.documentElement.dataset.theme = t;
-  $('theme').setAttribute('aria-pressed', String(t === 'dark'));
+  $('theme').textContent = t === 'dark' ? 'نهاري' : 'ليلي';
 }
 setTheme(store.get('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
 $('theme').onclick = () => {
   const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
   setTheme(t); store.set('theme', t);
 };
-let size = store.get('size') || 1.3;
+let size = store.get('size') || 1.35;
 function setSize(s) {
   const here = current && position();
-  size = Math.min(2, Math.max(1.05, s));
+  size = Math.min(2, Math.max(1.1, s));
   document.documentElement.style.setProperty('--size', size + 'rem');
   store.set('size', size);
   if (here) goTo(here);
@@ -45,11 +40,11 @@ $('smaller').onclick = () => setSize(size - .125);
 $('bigger').onclick = () => setSize(size + .125);
 
 /* موضع القراءة: أول عنصر ظاهر تحت الشريط ونسبة ما مر منه */
+const edge = () => document.querySelector('.bar').offsetHeight + 24;
 function position() {
-  const top = document.querySelector('.bar').offsetHeight + 20;
   for (const n of app.querySelectorAll('[data-pos]')) {
     const box = n.getBoundingClientRect();
-    if (box.bottom > top) return { p: n.dataset.pos, f: Math.max(0, (top - box.top) / box.height) };
+    if (box.bottom > edge()) return { p: n.dataset.pos, f: Math.max(0, (edge() - box.top) / box.height) };
   }
   return null;
 }
@@ -64,103 +59,127 @@ function save() {
   const here = current && position();
   if (here) store.set('pos:' + current, here);
 }
-function progress() {
+function track() {
   const max = document.documentElement.scrollHeight - innerHeight;
   bar.firstElementChild.style.width = (max > 0 ? Math.min(100, scrollY / max * 100) : 0) + '%';
+  let active = null;
+  for (const s of app.querySelectorAll('.story section')) {
+    if (!active || s.getBoundingClientRect().top <= edge() + 40) active = s.dataset.id;
+  }
+  for (const b of app.querySelectorAll('.toc button')) {
+    if (b.dataset.id === active) b.setAttribute('aria-current', 'true');
+    else b.removeAttribute('aria-current');
+  }
 }
 addEventListener('scroll', () => {
   if (!current) return;
-  progress(); clearTimeout(timer); timer = setTimeout(save, 250);
+  track(); clearTimeout(timer); timer = setTimeout(save, 250);
 }, { passive: true });
 addEventListener('pagehide', save);
 
-$('toc-open').onclick = () => toc.showModal();
-$('toc-close').onclick = () => toc.close();
+/* الفهرس على الشاشات الصغيرة */
+function openToc(open) {
+  const panel = $('toc');
+  if (!panel) return;
+  panel.classList.toggle('open', open);
+  tocBtn.setAttribute('aria-expanded', String(open));
+}
+tocBtn.onclick = () => openToc(!$('toc').classList.contains('open'));
+addEventListener('keydown', e => { if (e.key === 'Escape') openToc(false); });
+addEventListener('click', e => { if (!e.target.closest('#toc, #toc-btn')) openToc(false); });
 
 function readerTools(on) {
-  for (const id of ['toc-open', 'smaller', 'bigger']) $(id).hidden = !on;
+  for (const id of ['toc-btn', 'smaller', 'bigger']) $(id).hidden = !on;
   bar.hidden = !on;
+}
+
+const levelsOf = s => Object.keys(LABELS).filter(k => s.levels?.[k]?.chapters?.length);
+
+function card(story) {
+  const cover = el('div', { class: 'cover' });
+  if (story.cover) {
+    const img = el('img', { src: story.cover, alt: story.coverAlt || '', loading: 'lazy' });
+    img.onerror = () => cover.replaceChildren(story.title);
+    cover.append(img);
+  } else cover.append(story.title);
+  const keys = levelsOf(story);
+  return el('article', { class: 'card' }, cover,
+    el('div', { class: 'card-body' },
+      el('div', { class: 'badges' }, ...keys.map(k => el('span', { class: k === 'secondary' ? 'badge warm' : 'badge' }, LABELS[k]))),
+      el('h2', {}, story.title),
+      el('p', { class: 'summary' }, story.summary || ''),
+      el('div', { class: 'actions' }, ...keys.map(k => el('a', { class: 'btn', href: `#/${story.id}/${k}` },
+        (store.get(`pos:${story.id}/${k}`) ? 'تابع ' : 'افتح ') + LABELS[k])))));
 }
 
 function showLibrary() {
   document.title = 'رائد المستقبل | عِش الحكاية';
-  const cards = library.map(s => el('article', { class: 'card' },
-    el('img', { src: s.cover, alt: s.coverAlt || '' }),
-    el('div', {},
-      el('h2', {}, s.title),
-      el('p', { class: 'muted' }, s.subtitle),
-      s.status ? el('span', { class: 'badge' }, s.status) : null,
-      el('div', { class: 'actions' }, ...s.levels.map(l => el('a',
-        { class: 'btn', href: `#/${s.id}/${l.key}` },
-        (store.get(`pos:${s.id}/${l.key}`) ? 'تابع: ' : '') + l.label))))));
-  app.replaceChildren(
-    el('div', { class: 'hero' }, el('h1', {}, 'عِش الحكاية'), el('p', {}, 'سِيَرُ الصالحين، تُقرأ كأنك هناك')),
-    el('div', { class: 'grid' }, ...cards));
+  app.replaceChildren(el('div', { class: 'wrap' },
+    el('div', { class: 'intro' }, el('h1', {}, 'المكتبة'), el('p', {}, 'سِيَرٌ تُقرأ حكاياتٍ، بمستويين للطلاب.')),
+    stories.length
+      ? el('div', { class: 'grid' }, ...stories.map(card))
+      : el('p', { class: 'note' }, 'لا توجد قصص بعد.')));
 }
 
-function figure(img) {
-  return el('figure', {},
-    el('img', { src: img.src, alt: img.alt || '', loading: 'lazy', width: 800, height: 500 }),
-    img.caption ? el('figcaption', {}, img.caption) : null);
-}
+function showStory(story, key) {
+  const level = story.levels[key];
+  document.title = `${story.title} | ${LABELS[key]}`;
 
-function showStory(meta, level, data) {
-  document.title = `${meta.title} | ${level.label}`;
-  const sections = data.chapters.map(c => el('section', {},
+  const sections = level.chapters.map(c => el('section', { 'data-id': c.id },
     el('h2', { 'data-pos': c.id }, c.title),
-    c.image ? figure(c.image) : null,
-    ...(c.paragraphs.length
-      ? c.paragraphs.map((t, i) => el('p', { 'data-pos': `${c.id}:${i}` }, t))
-      : [el('p', { class: 'pending' }, 'هذا الفصل قيد الكتابة.')])));
+    c.image ? el('figure', {},
+      el('img', { src: c.image.src, alt: c.image.alt || '', width: 800, height: 500, loading: 'lazy' }),
+      c.image.caption ? el('figcaption', {}, c.image.caption) : null) : null,
+    ...(c.paragraphs || []).map((t, i) => el('p', { 'data-pos': `${c.id}:${i}` }, t))));
 
-  const sources = (data.sources || []).map(s => el('li', {},
-    s.url ? el('a', { href: s.url, target: '_blank', rel: 'noopener' }, s.title) : el('strong', {}, s.title),
-    ' ', el('span', { class: 'badge' }, s.grade),
+  const items = level.chapters.map(c => {
+    const b = el('button', { type: 'button', 'data-id': c.id }, c.title);
+    b.onclick = () => { openToc(false); goTo({ p: c.id }); };
+    return el('li', {}, b);
+  });
+
+  const sources = (level.sources || story.sources || []).map(s => el('li', {},
+    /^https?:/.test(s.url || '') ? el('a', { href: s.url, target: '_blank', rel: 'noopener' }, s.title) : el('strong', {}, s.title),
+    ' ', s.grade ? el('span', { class: 'badge warm' }, s.grade) : null,
     s.note ? el('div', { class: 'muted' }, s.note) : null));
 
-  app.replaceChildren(el('article', { class: 'reader' },
-    el('div', { class: 'title' }, el('h1', {}, meta.title), el('p', { class: 'muted' }, `${meta.subtitle} · ${level.label}`)),
-    el('div', { class: 'story' }, ...sections),
-    sources.length ? el('aside', { class: 'sources' }, el('h3', {}, 'المراجع ودرجة الثبوت'), el('ul', {}, ...sources)) : null));
-
-  $('toc-list').replaceChildren(...data.chapters.map(c => {
-    const b = el('button', { type: 'button' }, c.title);
-    b.onclick = () => { toc.close(); goTo({ p: c.id }); };
-    return el('li', {}, b);
-  }));
+  app.replaceChildren(el('div', { class: 'layout' },
+    el('nav', { class: 'toc', id: 'toc', 'aria-label': 'فهرس الفصول' }, el('h2', {}, 'الفهرس'), el('ol', {}, ...items)),
+    el('article', { class: 'reader' },
+      el('header', { class: 'title' },
+        el('span', { class: 'badge' }, LABELS[key]),
+        el('h1', {}, story.title),
+        el('p', { class: 'muted' }, story.subtitle || '')),
+      el('div', { class: 'story' }, ...sections),
+      sources.length ? el('aside', { class: 'sources' }, el('h2', {}, 'المراجع ودرجة الثبوت'), el('ul', {}, ...sources)) : null)));
 }
 
 async function route() {
   save();
   current = null;
   const me = ++visit;
-  if (toc.open) toc.close();
-  readerTools(false);
+  openToc(false);
   const [, id, key] = location.hash.split('/');
-  const meta = library.find(s => s.id === id);
-  const level = meta && meta.levels.find(l => l.key === key);
-  if (!level) { showLibrary(); scrollTo(0, 0); return; }
-  app.replaceChildren(el('p', { class: 'note' }, 'جارٍ فتح القصة…'));
-  try {
-    const data = await load(level.file);
-    await document.fonts.ready;
-    if (me !== visit) return;
-    showStory(meta, level, data);
-    readerTools(true);
-    scrollTo(0, 0);
-    const saved = store.get(`pos:${id}/${key}`);
-    if (saved) goTo(saved);
-    current = `${id}/${key}`;
-    progress();
-  } catch (e) {
-    console.error(e);
-    if (me === visit) app.replaceChildren(el('p', { class: 'note' }, 'تعذّر فتح القصة. حدّث الصفحة بعد قليل.'));
-  }
+  const story = stories.find(s => s.id === id);
+  if (!story || !levelsOf(story).includes(key)) { readerTools(false); showLibrary(); scrollTo(0, 0); return; }
+  showStory(story, key);
+  readerTools(true);
+  scrollTo(0, 0);
+  await document.fonts.ready;
+  if (me !== visit) return;
+  const saved = store.get(`pos:${id}/${key}`);
+  if (saved) goTo(saved);
+  current = `${id}/${key}`;
+  track();
 }
 
 (async () => {
   try {
-    library = (await load('stories/library.json')).stories;
+    const res = await fetch('stories.json', { cache: 'no-cache' });
+    if (res.status !== 404) {
+      if (!res.ok) throw new Error(res.status);
+      stories = (await res.json()).stories || [];
+    }
     history.scrollRestoration = 'manual';
     addEventListener('hashchange', route);
     route();
