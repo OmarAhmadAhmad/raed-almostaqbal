@@ -1,36 +1,66 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="رائد المستقبل | عِش الحكاية: مكتبة قصص عربية مجانية للطلاب">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f1e7">
 <title>رائد المستقبل | عِش الحكاية</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="bar">
-  <div class="bar-in">
-    <a class="brand" href="#/"><span class="mark" aria-hidden="true"></span><span>رائد المستقبل<small>عِش الحكاية</small></span></a>
-    <nav class="filter" id="filter" aria-label="تصفية حسب المستوى">
-      <button type="button" data-level="all">الكل</button>
-      <button type="button" data-level="primary">ابتدائي</button>
-      <button type="button" data-level="secondary">ثانوي</button>
-    </nav>
-    <div class="tools">
-      <button type="button" id="toc-btn" aria-controls="toc" aria-expanded="false" hidden>الفهرس</button>
-      <button type="button" id="smaller" aria-label="تصغير الخط" hidden>أ−</button>
-      <button type="button" id="bigger" aria-label="تكبير الخط" hidden>أ+</button>
-      <button type="button" id="theme">ليلي</button>
-    </div>
+<header class="site-header">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 5c7 6 11 12 11 20a11 11 0 0 1-22 0C13 17 17 11 24 5Z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M24 15v23M24 25c-4-2-7-5-8-9M24 31c4-2 7-5 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+    <div class="brand-text"><strong>رائد المستقبل</strong><span>عِش الحكاية</span></div>
   </div>
-  <div class="progress" id="progress" hidden><i></i></div>
+  <div class="header-tools">
+    <label class="search-box" aria-label="ابحث عن شخصية">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="searchInput" type="search" placeholder="ابحث عن صحابي..." autocomplete="off">
+    </label>
+    <div class="level-filter" role="group" aria-label="تصفية المستوى">
+      <button class="filter-btn is-active" data-filter="all">الكل</button>
+      <button class="filter-btn" data-filter="primary">ابتدائي</button>
+      <button class="filter-btn" data-filter="secondary">ثانوي</button>
+    </div>
+    <button id="themeToggle" class="icon-btn" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الليلي">
+      <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <svg class="moon" viewBox="0 0 24 24"><path d="M20 15.2A8.4 8.4 0 0 1 8.8 4 8.5 8.5 0 1 0 20 15.2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
 </header>
-<main id="app"><p class="note">جارٍ التحميل…</p></main>
-<footer>مكتبة عربية مجانية للطلاب</footer>
-<noscript><p class="note">يحتاج الموقع إلى تفعيل JavaScript.</p></noscript>
-<script src="app.js" defer></script>
+<main>
+  <section id="libraryView" class="library-view">
+    <div class="library-intro">
+      <div><p class="eyebrow">مكتبة الحكايات</p><h1>أبطال صنعوا التاريخ</h1><p>قصص الصحابة بلغة حيّة، بمستويين للقراءة، وصور تفتح أبواب الخيال.</p></div>
+      <div class="story-count"><span id="storyCount">0</span><small>حكاية متاحة</small></div>
+    </div>
+    <div id="storyGrid" class="story-grid" aria-live="polite"></div>
+    <div id="emptyState" class="empty-state" hidden><h2>لا توجد نتيجة مطابقة</h2><p>جرّب اسمًا آخر أو أعد اختيار المستوى.</p></div>
+  </section>
+  <section id="readerView" class="reader-view" hidden>
+    <div class="reader-toolbar">
+      <button id="backBtn" class="back-btn" type="button"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>المكتبة</button>
+      <div class="reader-title-mini" id="readerTitleMini"></div>
+      <div class="reader-actions">
+        <div class="level-switch" id="levelSwitch" role="group" aria-label="مستوى القراءة"></div>
+        <div class="font-controls" role="group" aria-label="حجم الخط"><button id="fontDown" class="tool-btn" type="button" aria-label="تصغير الخط">أ−</button><button id="fontUp" class="tool-btn" type="button" aria-label="تكبير الخط">أ+</button></div>
+      </div>
+    </div>
+    <div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+    <article class="reader-shell">
+      <header class="story-hero" id="storyHero"></header>
+      <details class="toc" id="tocBox" open><summary>فهرس الفصول <span id="chapterCount"></span></summary><nav id="tocList" aria-label="فهرس الفصول"></nav></details>
+      <div id="chapters" class="chapters"></div>
+      <details class="sources" id="sourcesBox"><summary>المراجع ودرجة الثبوت</summary><ul id="sourcesList"></ul></details>
+      <div class="reader-end"><button id="finishBtn" class="primary-btn" type="button">العودة إلى المكتبة</button></div>
+    </article>
+  </section>
+</main>
+<footer class="site-footer"><span>رائد المستقبل — عِش الحكاية</span><span>حكايات تُقرأ، وأثرٌ يبقى.</span></footer>
+<script src="app.js"></script>
 </body>
 </html>

@@ -1,211 +1,23 @@
-'use strict';
-const $ = id => document.getElementById(id);
-const app = $('app'), tocBtn = $('toc-btn'), bar = $('progress');
-const LABELS = { primary: 'ابتدائي', secondary: 'ثانوي' };
-let stories = [], filter = 'all', current = null, timer = 0, visit = 0;
-
-/* التخزين قد يكون ممنوعًا في التصفح الخاص */
-const store = {
-  get(k) { try { return JSON.parse(localStorage.getItem('raed:' + k)); } catch { return null; } },
-  set(k, v) { try { localStorage.setItem('raed:' + k, JSON.stringify(v)); } catch { /* تجاهل */ } }
-};
-
-function el(tag, attrs = {}, ...children) {
-  const node = document.createElement(tag);
-  for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
-  node.append(...children.filter(Boolean));
-  return node;
-}
-
-/* المظهر وحجم الخط */
-function setTheme(t) {
-  document.documentElement.dataset.theme = t;
-  $('theme').textContent = t === 'dark' ? 'نهاري' : 'ليلي';
-}
-setTheme(store.get('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
-$('theme').onclick = () => {
-  const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-  setTheme(t); store.set('theme', t);
-};
-let size = store.get('size') || 1.35;
-function setSize(s) {
-  const here = current && position();
-  size = Math.min(2, Math.max(1.1, s));
-  document.documentElement.style.setProperty('--size', size + 'rem');
-  store.set('size', size);
-  if (here) goTo(here);
-}
-setSize(size);
-$('smaller').onclick = () => setSize(size - .125);
-$('bigger').onclick = () => setSize(size + .125);
-
-/* موضع القراءة: أول عنصر ظاهر تحت الشريط ونسبة ما مر منه */
-const edge = () => document.querySelector('.bar').offsetHeight + 24;
-function position() {
-  for (const n of app.querySelectorAll('[data-pos]')) {
-    const box = n.getBoundingClientRect();
-    if (box.bottom > edge()) return { p: n.dataset.pos, f: Math.max(0, (edge() - box.top) / box.height) };
-  }
-  return null;
-}
-function goTo({ p, f = 0 }) {
-  const n = app.querySelector(`[data-pos="${CSS.escape(p)}"]`);
-  if (!n) return;
-  n.scrollIntoView();
-  if (f > 0) scrollBy(0, f * n.getBoundingClientRect().height);
-}
-function save() {
-  clearTimeout(timer);
-  const here = current && position();
-  if (here) store.set('pos:' + current, here);
-}
-function track() {
-  const max = document.documentElement.scrollHeight - innerHeight;
-  bar.firstElementChild.style.width = (max > 0 ? Math.min(100, scrollY / max * 100) : 0) + '%';
-  let active = null;
-  for (const s of app.querySelectorAll('.story section')) {
-    if (!active || s.getBoundingClientRect().top <= edge() + 40) active = s.dataset.id;
-  }
-  for (const b of app.querySelectorAll('.toc button')) {
-    if (b.dataset.id === active) b.setAttribute('aria-current', 'true');
-    else b.removeAttribute('aria-current');
-  }
-}
-addEventListener('scroll', () => {
-  if (!current) return;
-  track(); clearTimeout(timer); timer = setTimeout(save, 250);
-}, { passive: true });
-addEventListener('pagehide', save);
-
-/* الفهرس على الشاشات الصغيرة */
-function openToc(open) {
-  const panel = $('toc');
-  if (!panel) return;
-  panel.classList.toggle('open', open);
-  tocBtn.setAttribute('aria-expanded', String(open));
-}
-tocBtn.onclick = () => openToc(!$('toc').classList.contains('open'));
-addEventListener('keydown', e => { if (e.key === 'Escape') openToc(false); });
-addEventListener('click', e => { if (!e.target.closest('#toc, #toc-btn')) openToc(false); });
-
-function readerTools(on) {
-  $('filter').hidden = on;
-  for (const id of ['toc-btn', 'smaller', 'bigger']) $(id).hidden = !on;
-  bar.hidden = !on;
-}
-
-const levelsOf = s => Object.keys(LABELS).filter(k => s.levels?.[k]?.chapters?.length);
-
-function frame(image, label) {
-  const fallback = () => el('div', { class: 'placeholder', role: 'img', 'aria-label': label }, '۞');
-  if (!image?.src) return el('figure', {}, fallback());
-  const img = el('img', { src: image.src, alt: image.alt || '', width: 800, height: 500 });
-  const fig = el('figure', {}, img, image.caption ? el('figcaption', {}, image.caption) : null);
-  img.onerror = () => img.replaceWith(fallback());
-  return fig;
-}
-
-function card(story) {
-  const cover = el('div', { class: 'cover' });
-  if (story.cover) {
-    const img = el('img', { src: story.cover, alt: story.coverAlt || '' });
-    img.onerror = () => cover.replaceChildren(story.title);
-    cover.append(img);
-  } else cover.append(story.title);
-  const keys = levelsOf(story);
-  const last = store.get('last:' + story.id);
-  const key = filter !== 'all' ? filter : keys.includes(last) ? last : keys[0];
-  const started = store.get(`pos:${story.id}/${key}`);
-  return el('article', { class: 'card' }, cover,
-    el('div', { class: 'card-body' },
-      el('h2', {}, story.title),
-      el('p', { class: 'summary' }, story.subtitle || ''),
-      el('div', { class: 'badges' }, ...keys.map(k => el('span', { class: k === 'secondary' ? 'badge warm' : 'badge' }, LABELS[k]))),
-      el('div', { class: 'actions' }, el('a', { class: 'btn', href: `#/${story.id}/${key}` },
-        `${started ? 'متابعة' : 'فتح'} (${LABELS[key]})`))));
-}
-
-function showLibrary() {
-  document.title = 'رائد المستقبل | عِش الحكاية';
-  for (const b of $('filter').children) b.setAttribute('aria-pressed', String(b.dataset.level === filter));
-  const shown = stories.filter(s => levelsOf(s).length && (filter === 'all' || levelsOf(s).includes(filter)));
-  app.replaceChildren(el('div', { class: 'wrap' },
-    el('div', { class: 'intro' }, el('h1', {}, 'المكتبة')),
-    shown.length ? el('div', { class: 'grid' }, ...shown.map(card)) : el('p', { class: 'note' }, 'لا توجد قصص بعد.')));
-}
-for (const b of $('filter').children) b.onclick = () => {
-  filter = b.dataset.level;
-  if (location.hash && location.hash !== '#/') location.hash = '#/';
-  else showLibrary();
-};
-
-function showStory(story, key) {
-  const level = story.levels[key];
-  document.title = `${story.title} | ${LABELS[key]}`;
-  store.set('last:' + story.id, key);
-
-  const sections = level.chapters.map(c => el('section', { 'data-id': c.id },
-    el('h2', { 'data-pos': c.id }, c.title),
-    frame(c.image, c.title),
-    ...(c.paragraphs || []).map((t, i) => el('p', { 'data-pos': `${c.id}:${i}` }, t))));
-
-  const items = level.chapters.map(c => {
-    const b = el('button', { type: 'button', 'data-id': c.id }, c.title);
-    b.onclick = () => { openToc(false); goTo({ p: c.id }); };
-    return el('li', {}, b);
-  });
-
-  const switcher = el('div', { class: 'switch' }, ...levelsOf(story).map(k => {
-    const link = el('a', { href: `#/${story.id}/${k}` }, LABELS[k]);
-    if (k === key) link.setAttribute('aria-current', 'page');
-    return link;
-  }));
-
-  const sources = (level.sources || story.sources || []).map(s => el('li', {},
-    /^https?:/.test(s.url || '') ? el('a', { href: s.url, target: '_blank', rel: 'noopener' }, s.title) : el('strong', {}, s.title),
-    ' ', s.grade ? el('span', { class: 'badge warm' }, s.grade) : null,
-    s.note ? el('div', { class: 'muted' }, s.note) : null));
-
-  app.replaceChildren(el('div', { class: 'layout' },
-    el('nav', { class: 'toc', id: 'toc', 'aria-label': 'فهرس الفصول' }, el('h2', {}, 'الفهرس'), el('ol', {}, ...items)),
-    el('article', { class: 'reader' },
-      el('div', { class: 'nav-row' }, el('a', { href: '#/' }, 'عودة للمكتبة'), switcher),
-      el('header', { class: 'title' }, el('h1', {}, story.title), el('p', { class: 'muted' }, story.subtitle || '')),
-      el('div', { class: 'story' }, ...sections),
-      sources.length ? el('details', { class: 'sources' }, el('summary', {}, 'المراجع ودرجة الثبوت'), el('ul', {}, ...sources)) : null)));
-}
-
-async function route() {
-  save();
-  current = null;
-  const me = ++visit;
-  openToc(false);
-  const [, id, key] = location.hash.split('/');
-  const story = stories.find(s => s.id === id);
-  if (!story || !levelsOf(story).includes(key)) { readerTools(false); showLibrary(); scrollTo(0, 0); return; }
-  showStory(story, key);
-  readerTools(true);
-  scrollTo(0, 0);
-  await document.fonts.ready;
-  if (me !== visit) return;
-  const saved = store.get(`pos:${id}/${key}`);
-  if (saved) goTo(saved);
-  current = `${id}/${key}`;
-  track();
-}
-
-(async () => {
-  try {
-    const res = await fetch('stories.json', { cache: 'no-cache' });
-    if (res.status !== 404) {
-      if (!res.ok) throw new Error(res.status);
-      stories = (await res.json()).stories || [];
-    }
-    history.scrollRestoration = 'manual';
-    addEventListener('hashchange', route);
-    route();
-  } catch (e) {
-    console.error(e);
-    app.replaceChildren(el('p', { class: 'note' }, 'تعذّر تحميل المكتبة. حدّث الصفحة بعد قليل.'));
-  }
-})();
+const state={stories:[],filter:'all',query:'',current:null,level:'primary',chapterIndex:0,fontSize:parseInt(localStorage.getItem('raed-font-size')||'20',10)};
+const els={library:document.getElementById('libraryView'),reader:document.getElementById('readerView'),grid:document.getElementById('storyGrid'),empty:document.getElementById('emptyState'),count:document.getElementById('storyCount'),search:document.getElementById('searchInput'),theme:document.getElementById('themeToggle'),back:document.getElementById('backBtn'),finish:document.getElementById('finishBtn'),hero:document.getElementById('storyHero'),chapters:document.getElementById('chapters'),toc:document.getElementById('tocList'),chapterCount:document.getElementById('chapterCount'),levelSwitch:document.getElementById('levelSwitch'),titleMini:document.getElementById('readerTitleMini'),progress:document.getElementById('progressBar'),sourcesList:document.getElementById('sourcesList'),fontUp:document.getElementById('fontUp'),fontDown:document.getElementById('fontDown')};
+const palettes=[['#345e55','#b5833f'],['#704b3d','#c69b62'],['#2f536b','#b28a55'],['#5d6750','#c28f5f'],['#643f4a','#b98755'],['#3c5c52','#a87542']];
+function escapeHtml(v=''){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));}
+function paletteFor(id=''){let n=0;for(const ch of id)n+=ch.charCodeAt(0);return palettes[n%palettes.length];}
+function progressKey(id){return `raed-progress-${id}`;}
+function getProgress(id){try{return JSON.parse(localStorage.getItem(progressKey(id)));}catch{return null;}}
+async function init(){applyTheme(localStorage.getItem('raed-theme')||'light');document.documentElement.style.setProperty('--reader-size',`${state.fontSize}px`);bindEvents();try{const r=await fetch('stories.json',{cache:'no-store'});if(!r.ok)throw new Error('تعذر تحميل stories.json');const d=await r.json();state.stories=d.stories||[];}catch(e){els.grid.innerHTML=`<div class="empty-state"><h2>تعذر فتح المكتبة</h2><p>${escapeHtml(e.message)}</p></div>`;return;}renderLibrary();}
+function bindEvents(){els.search.addEventListener('input',e=>{state.query=e.target.value.trim();renderLibrary();});document.querySelectorAll('.filter-btn').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('is-active'));btn.classList.add('is-active');state.filter=btn.dataset.filter;renderLibrary();}));els.theme.addEventListener('click',()=>{const n=document.documentElement.dataset.theme==='dark'?'light':'dark';applyTheme(n);localStorage.setItem('raed-theme',n);});els.back.addEventListener('click',closeReader);els.finish.addEventListener('click',closeReader);els.fontUp.addEventListener('click',()=>setFont(state.fontSize+1));els.fontDown.addEventListener('click',()=>setFont(state.fontSize-1));window.addEventListener('scroll',updateProgress,{passive:true});window.addEventListener('resize',updateProgress);}
+function applyTheme(t){document.documentElement.dataset.theme=t;document.querySelector('meta[name="theme-color"]').setAttribute('content',t==='dark'?'#151c1b':'#f7f1e7');}
+function renderLibrary(){const q=state.query.toLowerCase();const visible=state.stories.filter(s=>{const mq=!q||`${s.name} ${s.subtitle||''}`.toLowerCase().includes(q);const ml=state.filter==='all'||Boolean(s.levels?.[state.filter]);return mq&&ml;});els.count.textContent=visible.length;els.empty.hidden=visible.length!==0;els.grid.innerHTML=visible.map(cardHtml).join('');els.grid.querySelectorAll('.open-btn').forEach(btn=>btn.addEventListener('click',()=>openStory(btn.dataset.id,btn.dataset.level)));}
+function cardHtml(s){const[a,b]=paletteFor(s.id);const p=getProgress(s.id);const levels=s.levels||{};const dl=p?.level||(levels.primary?'primary':'secondary');const cover=s.cover?`<img src="${escapeHtml(s.cover)}" alt="" onerror="this.remove()">`:'';const label=p?'تابع القراءة':'افتح الكتاب';return `<article class="story-card" style="--cover-a:${a};--cover-b:${b}"><div class="cover">${cover}<div class="cover-fallback"><span class="initial">${escapeHtml(s.name.trim().charAt(0))}</span><small>عِش الحكاية</small></div></div><div class="card-body"><h2>${escapeHtml(s.name)}</h2><p class="card-subtitle">${escapeHtml(s.subtitle||'')}</p><div class="level-badges">${levels.primary?'<span class="badge">ابتدائي</span>':''}${levels.secondary?'<span class="badge gold">ثانوي</span>':''}</div><div class="card-footer"><span class="card-meta">${(s.levels?.[dl]?.chapters||[]).length} فصول</span><button class="open-btn" type="button" data-id="${escapeHtml(s.id)}" data-level="${dl}">${label}</button></div></div></article>`;}
+function openStory(id,level){const s=state.stories.find(x=>x.id===id);if(!s)return;state.current=s;const saved=getProgress(id);state.level=s.levels?.[level]?level:(s.levels?.primary?'primary':'secondary');if(saved?.level&&s.levels?.[saved.level])state.level=saved.level;state.chapterIndex=Math.min(saved?.chapterIndex||0,(s.levels[state.level].chapters?.length||1)-1);els.library.hidden=true;els.reader.hidden=false;renderReader();window.scrollTo({top:0,behavior:'instant'});}
+function closeReader(){if(state.current)saveProgress();state.current=null;els.reader.hidden=true;els.library.hidden=false;renderLibrary();window.scrollTo({top:0,behavior:'instant'});}
+function renderReader(){const s=state.current;const ld=s.levels[state.level];const chapters=ld.chapters||[];els.titleMini.textContent=s.name;els.hero.innerHTML=`<p class="kicker">من سلسلة رجال حول الرسول</p><h1>${escapeHtml(s.name)}</h1><p class="subtitle">${escapeHtml(s.subtitle||'')}</p><div class="hero-meta"><span>${state.level==='primary'?'المستوى الابتدائي':'المستوى الثانوي'}</span><span>${chapters.length} فصول</span><span>قراءة متصلة</span></div>`;els.levelSwitch.innerHTML=['primary','secondary'].filter(k=>s.levels[k]).map(k=>`<button type="button" data-level="${k}" class="${state.level===k?'is-active':''}">${k==='primary'?'ابتدائي':'ثانوي'}</button>`).join('');els.levelSwitch.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>switchLevel(b.dataset.level)));els.chapterCount.textContent=`(${chapters.length})`;els.toc.innerHTML=chapters.map((c,i)=>`<button class="toc-link" data-index="${i}">${i+1}. ${escapeHtml(c.title)}</button>`).join('');els.toc.querySelectorAll('.toc-link').forEach(b=>b.addEventListener('click',()=>{const el=document.getElementById(`chapter-${b.dataset.index}`);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}));els.chapters.innerHTML=chapters.map((c,i)=>chapterHtml(c,i,chapters.length)).join('');els.chapters.querySelectorAll('.chapter-nav').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.dir==='next')goToChapter(state.chapterIndex+1);else goToChapter(state.chapterIndex-1);}));els.sourcesList.innerHTML=(ld.sources||[]).map(x=>`<li><span class="grade">${escapeHtml(x.grade)}</span>${escapeHtml(x.text)}</li>`).join('')||'<li>لم تُرفق مراجع لهذا المستوى بعد.</li>';requestAnimationFrame(()=>{const y=getProgress(s.id)?.scrollY||0;if(y>30)window.scrollTo({top:y,behavior:'instant'});updateProgress();});}
+function chapterHtml(c,i,total){const ps=(c.paragraphs||[]).map(p=>`<p>${escapeHtml(p)}</p>`).join('');const img=c.image?`<img src="${escapeHtml(c.image)}" alt="${escapeHtml(c.imageCaption||c.title)}" loading="lazy" onerror="this.parentElement.innerHTML=placeholderHtml()">`:placeholderHtml();return `<section class="chapter" id="chapter-${i}" data-index="${i}"><h2><span class="num">${i+1}</span>${escapeHtml(c.title)}</h2><figure class="chapter-figure"><div class="image-frame">${img}</div>${c.imageCaption?`<figcaption>${escapeHtml(c.imageCaption)}</figcaption>`:''}</figure>${ps}<div class="chapter-end"><button class="chapter-nav" type="button" data-dir="prev" ${i===0?'disabled':''}>الفصل السابق</button><button class="chapter-nav" type="button" data-dir="next" ${i===total-1?'disabled':''}>الفصل التالي</button></div></section>`;}
+function placeholderHtml(){return `<div class="image-placeholder"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8.5" cy="9" r="1.5" fill="currentColor"/><path d="m4 17 5-5 4 4 2-2 5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>مساحة الصورة جاهزة؛ أضف مسار الصورة داخل stories.json عند توفرها.</div>`;}
+function switchLevel(l){if(!state.current?.levels?.[l])return;saveProgress();state.level=l;state.chapterIndex=0;renderReader();window.scrollTo({top:0,behavior:'instant'});}
+function goToChapter(i){const cs=state.current?.levels?.[state.level]?.chapters||[];if(i<0||i>=cs.length)return;state.chapterIndex=i;saveProgress();const el=document.getElementById(`chapter-${i}`);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});}
+function saveProgress(){if(!state.current)return;localStorage.setItem(progressKey(state.current.id),JSON.stringify({level:state.level,chapterIndex:state.chapterIndex,scrollY:Math.round(window.scrollY),updatedAt:Date.now()}));}
+function updateProgress(){if(!state.current||els.reader.hidden)return;const max=document.documentElement.scrollHeight-window.innerHeight;const pct=max>0?Math.min(100,Math.max(0,window.scrollY/max*100)):0;els.progress.style.width=`${pct}%`;const ces=[...document.querySelectorAll('.chapter')];let active=0;ces.forEach((el,i)=>{if(el.getBoundingClientRect().top<180)active=i;});if(active!==state.chapterIndex){state.chapterIndex=active;saveProgress();}}
+function setFont(s){state.fontSize=Math.max(16,Math.min(30,s));document.documentElement.style.setProperty('--reader-size',`${state.fontSize}px`);localStorage.setItem('raed-font-size',state.fontSize);}
+init();
