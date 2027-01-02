@@ -2397,6 +2397,466 @@
           ]
         }
       }
+    },
+    {
+      "id": "zayd-ibn-al-khattab",
+      "name": "زيد بن الخطاب",
+      "subtitle": "أخو عمر... الذي سبقه إلى الإسلام والشهادة",
+      "cover": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itij2K7ZiCDYudmF2LEg2KjZhiDYp9mE2K7Yt9in2KgiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM0ZDRlM2IiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhNTc5NDkiLz48L2xpbmVhckdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0iciIgY3g9IjUwJSIgY3k9IjM1JSIgcj0iNjUlIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjZykiLz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNyKSIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI0NCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE4Ii8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjYxIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTIiLz48cGF0aCBkPSJNMCAzMzBRMTQ1IDI3NCAyODggMzMwVDU5MCAzMzBUODAwIDMwOFY0NTBIMFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xMCIvPjxwYXRoIGQ9Ik0wIDM3MFExNzUgMzIzIDM1NSAzNzJUODAwIDM1MFY0NTBIMFoiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4wNyIvPjxnPjxwYXRoIGQ9Ik0yNjAgMzMwUTQwMCAyMDUgNTQwIDMzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjUiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0zMzAgMzA1aDgwTTM1MiAyODVoNDIiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4yOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPjxwYXRoIGQ9Ik03MCAzOTBoNjYwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTgiLz48dGV4dCB4PSI0MDAiIHk9IjQyMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIuOCIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE5IiBkaXJlY3Rpb249InJ0bCI+2KPYrtmIINi52YXYsSDYqNmGINin2YTYrti32KfYqDwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+      "grave_or_site": {
+        "name": "موقع اليمامة التاريخي",
+        "type": "موقع تاريخي/مقبرة",
+        "note": "استُشهد زيد بن الخطاب رضي الله عنه في معركة اليمامة سنة 12 هـ، ودُفن في موضع المعركة.",
+        "wikimedia_search": "Yamama"
+      },
+      "levels": {
+        "primary": {
+          "label": "المستوى الابتدائي",
+          "chapters": [
+            {
+              "title": "أخو عمر",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itij2K7ZiCDYudmF2LEg2KjZhiDYp9mE2K7Yt9in2KgiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM0ZDRlM2IiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhNzc5NDciLz48L2xpbmVhckdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0iciIgY3g9IjUwJSIgY3k9IjM1JSIgcj0iNjUlIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjZykiLz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNyKSIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI0NCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE4Ii8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjYxIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTIiLz48cGF0aCBkPSJNMCAzMzBRMTQ1IDI3NCAyODggMzMwVDU5MCAzMzBUODAwIDMwOFY0NTBIMFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xMCIvPjxwYXRoIGQ9Ik0wIDM3MFExNzUgMzIzIDM1NSAzNzJUODAwIDM1MFY0NTBIMFoiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4wNyIvPjxnPjxwYXRoIGQ9Ik0yNjAgMzMwUTQwMCAyMDUgNTQwIDMzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjUiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0zMzAgMzA1aDgwTTM1MiAyODVoNDIiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4yOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPjxwYXRoIGQ9Ik03MCAzOTBoNjYwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTgiLz48dGV4dCB4PSI0MDAiIHk9IjQyMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIuOCIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE5IiBkaXJlY3Rpb249InJ0bCI+2KPYrtmIINi52YXYsSDYqNmGINin2YTYrti32KfYqDwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+              "imageCaption": "مكة القديمة عند الفجر، بيتٌ من حجر، وطريقٌ ضيق، وضوءٌ ذهبي. مشهد رمزي.",
+              "paragraphs": [
+                "كانَ زيدُ بنُ الخطابِ أخا عمرَ بنِ الخطابِ لأبيهِ. وكانَ أسنَّ من عمرَ، لكنّهُ أسلمَ قبلَهُ. وكانَ رجلًا طويلًا، أسمرَ، قويَّ البدنِ، شديدَ البأسِ. وكانَ من السابقينَ إلى الإسلامِ.",
+                "أسلمَ زيدٌ في بدايةِ الدعوةِ، وكانَ من الذينَ عُذّبوا في مكةَ. وكانَ لا يخافُ في اللهِ لومةَ لائمٍ. وكانَ يُحبُّ النبيَّ ﷺ حبًّا شديدًا. وكانَ يقولُ: إنّي لأُريدُ أن أكونَ من أهلِ الجنةِ.",
+                "لمّا أسلمَ عمرُ، فرحَ زيدٌ فرحًا شديدًا. وكانَ يقولُ: إنّي لأرجو أن يكونَ إسلامُ عمرَ عزًّا للإسلامِ. وكانَ عمرُ يُحبُّ أخاهُ، ويعرفُ لهُ فضلَهُ. وكانَ زيدٌ يُحبُّ عمرَ، ويُشيرُ عليهِ بالخيرِ.",
+                "هاجرَ زيدٌ إلى المدينةِ، وشهدَ بدرًا وأُحدًا والخندقَ وسائرَ المشاهدِ. وكانَ في المعركةِ ثابتًا، لا يخافُ. وكانَ يقولُ: إنّي لأُحبُّ أن أُقاتلَ في سبيلِ اللهِ حتى أُقتلَ. وكانَ لا يطلبُ غنيمةً ولا شهرةً."
+              ]
+            },
+            {
+              "title": "من السابقين",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItmF2YYg2KfZhNiz2KfYqNmC2YrZhiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzQ1NTM0NyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E1Nzk0OSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNTAlIiBjeT0iMzUlIiByPSI2NSUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI3IpIi8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjQ0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTgiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIvPjxwYXRoIGQ9Ik0wIDMzMFExNDUgMjc0IDI4OCAzMzBUNTkwIDMzMFQ4MDAgMzA4VjQ1MEgwWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEwIi8+PHBhdGggZD0iTTAgMzcwUTE3NSAzMjMgMzU1IDM3MlQ4MDAgMzUwVjQ1MEgwWiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjA3Ii8+PGc+PHBhdGggZD0iTTMzMCAzNDAgNTAwIDE3ME00NzAgMTY1bDMwIDMwTTMxMCAzMjBsNTAgNTBNMzQwIDI5MGw4MCA4MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjU1IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48cGF0aCBkPSJNNzAgMzkwaDY2MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHRleHQgeD0iNDAwIiB5PSI0MjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjgiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxOSIgZGlyZWN0aW9uPSJydGwiPtmF2YYg2KfZhNiz2KfYqNmC2YrZhjwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+              "imageCaption": "سيفٌ قديمٌ على صخرةٍ في الصحراء، وضوءُ شمسٍ قوي، وسماءٌ صافية. مشهد رمزي.",
+              "paragraphs": [
+                "كانَ زيدٌ من السابقينَ إلى الإسلامِ، ومن الذينَ شهدوا بدرًا. وكانَ النبيُّ ﷺ يُحبُّهُ، ويعرفُ صدقَهُ. وكانَ زيدٌ يُحبُّ النبيَّ ﷺ أكثرَ من نفسِهِ.",
+                "كانَ زيدٌ من الذينَ لا يطلبونَ منصبًا. وكانَ يقولُ: إنّي لا أُريدُ من الدنيا إلا ما يُعينُني على طاعةِ اللهِ. وكانَ يرى أنّ الجهادَ أفضلُ ما يُقضّي بهِ المسلمُ حياتَهُ.",
+                "كانَ زيدٌ يُحبُّ أخاهُ عمرَ، لكنّهُ لم يكنْ يعتمدُ على نسبِهِ. وكانَ يريدُ أن يكونَ زيدَ بنَ الخطابِ، لا مجرّدَ أخي الخليفةِ. وكانَ يقولُ: إنّما أنا رجلٌ من المسلمينَ، أُحبُّ أن أُطيعَ اللهَ.",
+                "كانَ زيدٌ من الذينَ عرفوا قيمةَ الصبرِ. وكانَ يقولُ: إنّ الصبرَ نصفُ الإيمانِ. وكانَ يرى أنّ المسلمَ يجبُ أن يصبرَ على الأذى، وأن يُقابِلَ الإساءةَ بالإحسانِ."
+              ]
+            },
+            {
+              "title": "اليمامة",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itin2YTZitmF2KfZhdipIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjM2U1YTUyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTY3YzRhIi8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9InIiIGN4PSI1MCUiIGN5PSIzNSUiIHI9IjY1JSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMjQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI2cpIi8+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjcikiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNDQiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xOCIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI2MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjEyIi8+PHBhdGggZD0iTTAgMzMwUTE0NSAyNzQgMjg4IDMzMFQ1OTAgMzMwVDgwMCAzMDhWNDUwSDBaIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTAiLz48cGF0aCBkPSJNMCAzNzBRMTc1IDMyMyAzNTUgMzcyVDgwMCAzNTBWNDUwSDBaIiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMDciLz48Zz48cGF0aCBkPSJNMzQwIDM1MFYxNzAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii42IiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNMzQ0IDE4MGgxMzVsLTMwIDQyIDMwIDQySDM0NFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yMiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjU1IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PHBhdGggZD0iTTcwIDM5MGg2NjAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPjx0ZXh0IHg9IjQwMCIgeT0iNDIzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9Ii44IiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGRpcmVjdGlvbj0icnRsIj7Yp9mE2YrZhdin2YXYqTwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+              "imageCaption": "أرضُ اليمامة عند الغروب، رايةٌ عاليةٌ، ورماحٌ بعيدة، وسماءٌ برتقالية. مشهد رمزي.",
+              "paragraphs": [
+                "بعدَ وفاةِ النبيِّ ﷺ، ارتدَّ كثيرٌ من العربِ. وخرجَ المسلمونَ لقتالِهِم. وكانَ من أعظمِ المعاركِ معركةُ اليمامةِ، حيثُ واجهوا مسيلمةَ الكذّابَ وجيشَهُ.",
+                "كانَ زيدُ بنُ الخطابِ حاملَ رايةِ المسلمينَ في اليمامةِ. وكانَ الجيشُ قد تراجعَ في أولِ الأمرِ. فجعلَ زيدٌ يقولُ: أما الرجالُ فلا رجالَ. وكانَ يتقدّمُ بالرايةِ، ويُقاتلُ حتى يُثبّتَ الناسَ.",
+                "كانَ زيدٌ يقولُ: اللهمّ إنّي أعتذرُ إليكَ من فرارِ أصحابي، وأبرأُ إليكَ مما جاءَ بهِ مسيلمةُ. ثمّ تقدّمَ بالرايةِ، فقاتلَ حتى سقطَ شهيدًا. كانَ عمرُهُ نحوَ خمسينَ سنةً.",
+                "لمّا بلغَ عمرَ خبرُ استشهادِ أخيهِ، حزنَ حزنًا شديدًا. وكانَ يقولُ: سبقني زيدٌ إلى الحسنيينِ: أسلمَ قبلي، واستُشهدَ قبلي. وكانَ زيدٌ قد عاشَ حياةً مليئةً بالجهادِ، من مكةَ إلى المدينةِ إلى اليمامةِ."
+              ]
+            },
+            {
+              "title": "الثبات",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itin2YTYq9io2KfYqiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzRiNTI0MyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E0Nzk0OSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNTAlIiBjeT0iMzUlIiByPSI2NSUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI3IpIi8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjQ0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTgiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIvPjxwYXRoIGQ9Ik0wIDMzMFExNDUgMjc0IDI4OCAzMzBUNTkwIDMzMFQ4MDAgMzA4VjQ1MEgwWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEwIi8+PHBhdGggZD0iTTAgMzcwUTE3NSAzMjMgMzU1IDM3MlQ4MDAgMzUwVjQ1MEgwWiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjA3Ii8+PGc+PGVsbGlwc2UgY3g9IjQwMCIgY3k9IjMxNSIgcng9IjgyIiByeT0iMTgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii41NSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTMzMCAzMTV2LTc1aDE0MHY3NU0zNTAgMjQwdi0zNGgxMDB2MzQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii40NSIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPjxwYXRoIGQ9Ik03MCAzOTBoNjYwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTgiLz48dGV4dCB4PSI0MDAiIHk9IjQyMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIuOCIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE5IiBkaXJlY3Rpb249InJ0bCI+2KfZhNir2KjYp9iqPC90ZXh0PjxwYXRoIGQ9Ik01MiA1Mmg0Mk01MiA1MnY0Mk03NDggMzU2djQyaC00MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=",
+              "imageCaption": "بئرٌ قديمةٌ في أرضٍ مفتوحة، وحجارةٌ متفرقة، وسماءٌ عند الغروب. مشهد رمزي.",
+              "paragraphs": [
+                "كانَ زيدٌ مثالًا للثباتِ. لم يكنْ يتراجعُ إذا اشتدَّ الخطرُ. وكانَ يقولُ: إنّ الرايةَ لا تسقطُ ما دامَ في يدِ حاملِها نفسٌ. وكانَ يرى أنّ القائدَ يجبُ أن يكونَ قدوةً لجنودِهِ.",
+                "كانَ زيدٌ يُحبُّ أن يُقاتلَ في الصفوفِ الأولى. وكانَ لا يخافُ الموتَ، لأنّهُ كانَ يرى أنّ الحياةَ الحقيقيةَ هيَ في طاعةِ اللهِ. وكانَ يقولُ: إنّي لأرجو أن أكونَ من الشهداءِ.",
+                "كانَ زيدٌ من الذينَ عرفوا قيمةَ الاجتماعِ. وكانَ يقولُ: إنّ الأمةَ إذا اجتمعتْ على الحقِّ، لم يضرَّها من خالفَها. وكانَ يُحبُّ أن يكونَ الناسُ إخوةً، لا متفرّقينَ.",
+                "كانَ زيدٌ يُحبُّ النبيَّ ﷺ حبًّا شديدًا. وكانَ يبكي إذا تذكّرَ أيّامَهُ معَهُ. وكانَ يقولُ: ما رأيتُ أحدًا أرحمَ ولا أعدلَ من رسولِ اللهِ ﷺ. وكانَ يُوصي الناسَ بالتمسّكِ بسنّتِهِ."
+              ]
+            },
+            {
+              "title": "ذكرى الشهيد",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itiw2YPYsdmJINin2YTYtNmH2YrYryI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzRlNTM0MCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E1N2E0OSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNTAlIiBjeT0iMzUlIiByPSI2NSUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI3IpIi8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjQ0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTgiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIvPjxwYXRoIGQ9Ik0wIDMzMFExNDUgMjc0IDI4OCAzMzBUNTkwIDMzMFQ4MDAgMzA4VjQ1MEgwWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEwIi8+PHBhdGggZD0iTTAgMzcwUTE3NSAzMjMgMzU1IDM3MlQ4MDAgMzUwVjQ1MEgwWiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjA3Ii8+PGc+PHBhdGggZD0iTTMwMCAzMzV2LTgycTEwMC05MCAyMDAgMHY4Mk0zNTUgMzM1di01NXE0NS00MCA5MCAwdjU1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNTUiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik00MDAgMTg1di0zMiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjQ1IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PHBhdGggZD0iTTcwIDM5MGg2NjAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPjx0ZXh0IHg9IjQwMCIgeT0iNDIzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9Ii44IiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGRpcmVjdGlvbj0icnRsIj7YsNmD2LHZiSDYp9mE2LTZh9mK2K88L3RleHQ+PHBhdGggZD0iTTUyIDUyaDQyTTUyIDUydjQyTTc0OCAzNTZ2NDJoLTQyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjwvc3ZnPg==",
+              "imageCaption": "مسجدٌ صغيرٌ في اليمامة عند المغرب، نخيلٌ بعيد، وسماءٌ هادئة. مشهد رمزي.",
+              "paragraphs": [
+                "بقيَ اسمُ زيدِ بنِ الخطابِ في قلوبِ المسلمينَ. كانوا يذكرونَ ثباتَهُ في اليمامةِ، وموقفَهُ حينَ تراجعَ الناسُ. وكانوا يُعلّمونَ أولادَهُم أنّ زيدًا كانَ أخا الخليفةِ، لكنّهُ لم يعتمدْ على نسبِهِ، بل على عملِهِ.",
+                "لم يتركْ زيدٌ مالًا ولا مُلكًا، بل تركَ سيرةَ رجلٍ سبقَ أخاهُ إلى الإسلامِ والشهادةِ. وكانَ يقولُ: إنّي لا أُريدُ من الدنيا إلا ما يُعينُني على طاعةِ اللهِ.",
+                "كانَ زيدٌ يُحبُّ النبيَّ ﷺ حبًّا شديدًا. وكانَ يُوصي الناسَ بالتمسّكِ بسنّتِهِ. وكانَ يقولُ: ما رأيتُ أحدًا أرحمَ ولا أعدلَ من رسولِ اللهِ ﷺ.",
+                "ذهبَ زيدٌ، وبقيَ أثرُهُ. وكانتْ حياتُهُ تُذكّرُ الناسَ بأنّ الشهادةَ ليستْ نهايةً، بل بدايةٌ. وكانَ رجلًا عظيمًا، لكنّهُ ظلّ يرى نفسَهُ عبدًا صغيرًا بينَ يديِ اللهِ."
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "text": "صحيح البخاري — فضائل زيد بن الخطاب وشهادته.",
+              "grade": "صحيح"
+            },
+            {
+              "text": "سيرة ابن هشام — إسلام زيد وهجرته.",
+              "grade": "سيرة مشهورة"
+            },
+            {
+              "text": "تاريخ الطبري — معركة اليمامة واستشهاد زيد.",
+              "grade": "سيرة مشهورة"
+            },
+            {
+              "text": "رجال حول الرسول — خالد محمد خالد، فصل زيد بن الخطاب، للاستئناس الأدبي.",
+              "grade": "سيرة مشهورة"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "talha-ibn-ubaydillah",
+      "name": "طلحة بن عبيد الله",
+      "subtitle": "طلحة الخير... الذي حمى النبي بجسده",
+      "cover": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itiq2KfYrNixINmF2YYg2KrZitmFIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjNGE1NDQ0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTU3OTRhIi8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9InIiIGN4PSI1MCUiIGN5PSIzNSUiIHI9IjY1JSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMjQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI2cpIi8+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjcikiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNDQiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xOCIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI2MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjEyIi8+PHBhdGggZD0iTTAgMzMwUTE0NSAyNzQgMjg4IDMzMFQ1OTAgMzMwVDgwMCAzMDhWNDUwSDBaIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTAiLz48cGF0aCBkPSJNMCAzNzBRMTc1IDMyMyAzNTUgMzcyVDgwMCAzNTBWNDUwSDBaIiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMDciLz48Zz48cGF0aCBkPSJNMjc1IDMyNWgyNTBNMjk1IDMyNXYtODBoMjEwdjgwTTMxNSAyNDVsMzAtNDBoMTMwbDMwIDQwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTM1MCAyNDV2ODBNNDAwIDI0NXY4ME00NTAgMjQ1djgwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMjUiLz48L2c+PHBhdGggZD0iTTcwIDM5MGg2NjAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPjx0ZXh0IHg9IjQwMCIgeT0iNDIzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9Ii44IiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGRpcmVjdGlvbj0icnRsIj7Yqtin2KzYsSDZhdmGINiq2YrZhTwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+      "grave_or_site": {
+        "name": "مقبرة ظاهر البصرة",
+        "type": "موقع تاريخي/مقبرة",
+        "note": "توفي طلحة بن عبيد الله رضي الله عنه في موقعة الجمل سنة 36 هـ، ودُفن بظاهر البصرة.",
+        "wikimedia_search": "Basra"
+      },
+      "levels": {
+        "primary": {
+          "label": "المستوى الابتدائي",
+          "chapters": [
+            {
+              "title": "تاجر من تيم",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itiq2KfYrNixINmF2YYg2KrZitmFIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjNGE1NDQ0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTc3YTQ5Ii8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9InIiIGN4PSI1MCUiIGN5PSIzNSUiIHI9IjY1JSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMjQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI2cpIi8+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjcikiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNDQiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xOCIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI2MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjEyIi8+PHBhdGggZD0iTTAgMzMwUTE0NSAyNzQgMjg4IDMzMFQ1OTAgMzMwVDgwMCAzMDhWNDUwSDBaIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTAiLz48cGF0aCBkPSJNMCAzNzBRMTc1IDMyMyAzNTUgMzcyVDgwMCAzNTBWNDUwSDBaIiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMDciLz48Zz48cGF0aCBkPSJNMjc1IDMyNWgyNTBNMjk1IDMyNXYtODBoMjEwdjgwTTMxNSAyNDVsMzAtNDBoMTMwbDMwIDQwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTM1MCAyNDV2ODBNNDAwIDI0NXY4ME00NTAgMjQ1djgwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMjUiLz48L2c+PHBhdGggZD0iTTcwIDM5MGg2NjAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPjx0ZXh0IHg9IjQwMCIgeT0iNDIzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9Ii44IiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGRpcmVjdGlvbj0icnRsIj7Yqtin2KzYsSDZhdmGINiq2YrZhTwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+              "imageCaption": "سوقٌ قديمٌ في مكة، أكياسُ تمرٍ وأقمشة، وضوءُ شمسٍ على الحجر. مشهد رمزي.",
+              "paragraphs": [
+                "كانَ طلحةُ بنُ عبيدِ اللهِ من بني تيمٍ، من قريشٍ. كانَ تاجرًا ناجحًا، كثيرَ المالِ. وكانَ يُعرفُ بالكرمِ، ويُساعدُ المحتاجينَ. وكانَ رجلًا حسنَ الوجهِ، فصيحَ اللسانِ.",
+                "سمعَ طلحةُ بدعوةِ النبيِّ ﷺ، فأسلمَ. وكانَ من السابقينَ إلى الإسلامِ. وكانَ من العشرةِ الذينَ بشّرَهُم النبيُّ ﷺ بالجنةِ. وكانَ يُحبُّ النبيَّ ﷺ حبًّا شديدًا.",
+                "كانَ طلحةُ من الذينَ عُذّبوا في مكةَ. وكانَ لا يخافُ في اللهِ لومةَ لائمٍ. وكانَ يقولُ: إنّي لأُريدُ أن أكونَ من أهلِ الجنةِ. وكانَ يُنفقُ من مالِهِ في سبيلِ اللهِ.",
+                "هاجرَ طلحةُ إلى المدينةِ، وشهدَ بدرًا وأُحدًا والخندقَ وسائرَ المشاهدِ. وكانَ في المعركةِ ثابتًا، لا يخافُ. وكانَ يقولُ: إنّي لأُحبُّ أن أُقاتلَ في سبيلِ اللهِ حتى أُقتلَ."
+              ]
+            },
+            {
+              "title": "طلحة الخير",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Iti32YTYrdipINin2YTYrtmK2LEiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM0NTUzNDciLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhNTc5NGEiLz48L2xpbmVhckdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0iciIgY3g9IjUwJSIgY3k9IjM1JSIgcj0iNjUlIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjZykiLz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNyKSIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI0NCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE4Ii8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjYxIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTIiLz48cGF0aCBkPSJNMCAzMzBRMTQ1IDI3NCAyODggMzMwVDU5MCAzMzBUODAwIDMwOFY0NTBIMFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xMCIvPjxwYXRoIGQ9Ik0wIDM3MFExNzUgMzIzIDM1NSAzNzJUODAwIDM1MFY0NTBIMFoiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4wNyIvPjxnPjxwYXRoIGQ9Ik00MDAgMTg1bDk1IDM1djY1YzAgNjUtNDUgMTAwLTk1IDEyMC01MC0yMC05NS01NS05NS0xMjB2LTY1WiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjU1IiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNNDAwIDIyNXYxMDVNMzU1IDI2MGg5MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjMiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48cGF0aCBkPSJNNzAgMzkwaDY2MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHRleHQgeD0iNDAwIiB5PSI0MjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjgiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxOSIgZGlyZWN0aW9uPSJydGwiPti32YTYrdipINin2YTYrtmK2LE8L3RleHQ+PHBhdGggZD0iTTUyIDUyaDQyTTUyIDUydjQyTTc0OCAzNTZ2NDJoLTQyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjwvc3ZnPg==",
+              "imageCaption": "درعٌ قديمٌ على صخرةٍ، وضوءُ شمسٍ قوي، وسماءٌ صافية. مشهد رمزي.",
+              "paragraphs": [
+                "كانَ طلحةُ يُعرفُ بطلحةِ الخيرِ، لأنّهُ كانَ كثيرَ الخيرِ. وكانَ يُنفقُ من مالِهِ على الفقراءِ، ويُقرضُ المحتاجينَ. وكانَ يقولُ: إنّ المالَ لا يزيدُ بالكنزِ، بل يزيدُ بالعطاءِ.",
+                "كانَ طلحةُ من الذينَ شهدوا أُحدًا. وفي أُحدٍ، حمى النبيَّ ﷺ بجسدِهِ. وكانَ يُدافعُ عنهُ، ويَرمي عنهُ. وكانَ يقولُ: إنّي لأُفدي رسولَ اللهِ ﷺ بنفسي.",
+                "أصابَ طلحةَ جرحٌ في يدِهِ في أُحدٍ، فشُلّتْ أصبعُهُ. وكانَ يقولُ: ما يسرّني أنّي لم أُصَبْ في سبيلِ اللهِ. وكانَ يرى أنّ الجراحَ في سبيلِ اللهِ شرفٌ، لا عيبٌ.",
+                "كانَ طلحةُ من الذينَ عرفوا قيمةَ الصبرِ. وكانَ يقولُ: إنّ الصبرَ نصفُ الإيمانِ. وكانَ يرى أنّ المسلمَ يجبُ أن يصبرَ على الأذى، وأن يُقابِلَ الإساءةَ بالإحسانِ."
+              ]
+            },
+            {
+              "title": "أُحد",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itij2Y/YrdivIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjM2U1ODUzIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTY3YzRhIi8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9InIiIGN4PSI1MCUiIGN5PSIzNSUiIHI9IjY1JSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMjQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI2cpIi8+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjcikiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNDQiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xOCIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI2MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjEyIi8+PHBhdGggZD0iTTAgMzMwUTE0NSAyNzQgMjg4IDMzMFQ1OTAgMzMwVDgwMCAzMDhWNDUwSDBaIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTAiLz48cGF0aCBkPSJNMCAzNzBRMTc1IDMyMyAzNTUgMzcyVDgwMCAzNTBWNDUwSDBaIiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMDciLz48Zz48cGF0aCBkPSJtMjQ1IDM0MCAxMDUtMTcwIDgwIDEyNSA1NS04MCA5NSAxMjVaIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNTUiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48cGF0aCBkPSJNNzAgMzkwaDY2MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHRleHQgeD0iNDAwIiB5PSI0MjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjgiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxOSIgZGlyZWN0aW9uPSJydGwiPtij2Y/YrdivPC90ZXh0PjxwYXRoIGQ9Ik01MiA1Mmg0Mk01MiA1MnY0Mk03NDggMzU2djQyaC00MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=",
+              "imageCaption": "جبل أُحد عند الغروب، صخورٌ حمراء، ورماحٌ بعيدة، وسماءٌ برتقالية. مشهد رمزي.",
+              "paragraphs": [
+                "في أُحدٍ، اشتدَّ القتالُ، وتفرّقَ الناسُ. وكانَ طلحةُ من الذينَ ثبتوا معَ النبيِّ ﷺ. كانَ يُقاتلُ بيدٍ قويّةٍ، وقلبٍ ثابتٍ. وكانَ يُدافعُ عن النبيِّ ﷺ بجسدِهِ.",
+                "كانَ طلحةُ يرى أنّ الشهادةَ أعلى ما يتمنّاهُ المسلمُ. وكانَ يقولُ: إنّي لأرجو أن أُقتلَ في سبيلِ اللهِ، وأن أُبعثَ شهيدًا. وكانَ لا يخافُ الموتَ، لأنّهُ كانَ يرى أنّ الحياةَ الحقيقيةَ هيَ في طاعةِ اللهِ.",
+                "كانَ طلحةُ من الذينَ حفّزوا المسلمينَ في المعركةِ. وكانَ يقولُ: إنّ الجنةَ تحتَ ظلالِ السيوفِ. وكانَ يُذكّرُهُم باللهِ، ويُثبّتُ قلوبَهُم. وكانَ لا يطلبُ غنيمةً، بل كانَ يطلبُ رضا اللهِ.",
+                "بعدَ أُحدٍ، ظلّ طلحةُ يُجاهدُ معَ النبيِّ ﷺ. وكانَ من الذينَ شهدوا صلحَ الحديبيةِ. وكانَ يُحبُّ النبيَّ ﷺ، ويُطيعهُ في كلِّ أمرٍ. وكانَ يقولُ: إنّي بايعتُ رسولَ اللهِ ﷺ على السمعِ والطاعةِ."
+              ]
+            },
+            {
+              "title": "البصرة",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itin2YTYqNi12LHYqSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzRiNTI0MyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E0Nzk0OSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNTAlIiBjeT0iMzUlIiByPSI2NSUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI3IpIi8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjQ0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTgiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIvPjxwYXRoIGQ9Ik0wIDMzMFExNDUgMjc0IDI4OCAzMzBUNTkwIDMzMFQ4MDAgMzA4VjQ1MEgwWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEwIi8+PHBhdGggZD0iTTAgMzcwUTE3NSAzMjMgMzU1IDM3MlQ4MDAgMzUwVjQ1MEgwWiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjA3Ii8+PGc+PHBhdGggZD0iTTI4MCAzMzBWMjQ1aDU1djg1TTM1MCAzMzBWMTk1aDY4djEzNU00MzIgMzMwVjI2MGg0NXY3MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjUiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48cGF0aCBkPSJNNzAgMzkwaDY2MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHRleHQgeD0iNDAwIiB5PSI0MjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjgiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxOSIgZGlyZWN0aW9uPSJydGwiPtin2YTYqNi12LHYqTwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+              "imageCaption": "مدينة البصرة القديمة عند الغروب، ماءٌ بعيد، وبيوتٌ من طين، وسماءٌ برتقالية. مشهد رمزي.",
+              "paragraphs": [
+                "بعدَ وفاةِ النبيِّ ﷺ، شاركَ طلحةُ في الفتوحاتِ. وكانَ من الذينَ فتحوا فارسَ. وكانَ يُقاتلُ بيدٍ قويّةٍ، وقلبٍ ثابتٍ. وكانَ يقولُ: إنّي لأُريدُ أن أُقاتلَ في سبيلِ اللهِ حتى أُقتلَ.",
+                "في خلافةِ عثمانَ، كانَ طلحةُ من أصحابِ الشورى. وكانَ يُحبُّ عثمانَ، ويُدافعُ عنهُ. ولمّا قُتلَ عثمانُ، حزنَ حزنًا شديدًا. وكانَ يرى أنّ المسلمينَ يجبُ أن يجتمعوا على خليفةٍ واحدٍ.",
+                "في موقعةِ الجملِ، خرجَ طلحةُ معَ عائشةَ والزبيرِ. وكانَ يرى أنّهُ على حقٍّ. لكنّ المعركةَ كانتْ فتنةً، وسفكَتْ دماءَ المسلمينَ. وكانَ طلحةُ من الذينَ قُتلوا فيها.",
+                "توفّيَ طلحةُ سنةَ ستٍّ وثلاثينَ للهجرةِ، ودُفنَ بظاهرِ البصرةِ. كانَ عمرُهُ نحوَ اثنتينِ وستينَ سنةً. وكانَ من العشرةِ المبشّرينَ بالجنةِ. وكانَ قد عاشَ حياةً مليئةً بالجهادِ والعطاءِ."
+              ]
+            },
+            {
+              "title": "في الجنة",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItmB2Yog2KfZhNis2YbYqSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzRlNTM0MCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E1N2E0OSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNTAlIiBjeT0iMzUlIiByPSI2NSUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI3IpIi8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjQ0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTgiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIvPjxwYXRoIGQ9Ik0wIDMzMFExNDUgMjc0IDI4OCAzMzBUNTkwIDMzMFQ4MDAgMzA4VjQ1MEgwWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEwIi8+PHBhdGggZD0iTTAgMzcwUTE3NSAzMjMgMzU1IDM3MlQ4MDAgMzUwVjQ1MEgwWiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjA3Ii8+PGc+PHBhdGggZD0iTTMwMCAzMzV2LTgycTEwMC05MCAyMDAgMHY4Mk0zNTUgMzM1di01NXE0NS00MCA5MCAwdjU1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNTUiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik00MDAgMTg1di0zMiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjQ1IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PHBhdGggZD0iTTcwIDM5MGg2NjAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPjx0ZXh0IHg9IjQwMCIgeT0iNDIzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9Ii44IiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGRpcmVjdGlvbj0icnRsIj7ZgdmKINin2YTYrNmG2Kk8L3RleHQ+PHBhdGggZD0iTTUyIDUyaDQyTTUyIDUydjQyTTc0OCAzNTZ2NDJoLTQyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjwvc3ZnPg==",
+              "imageCaption": "مسجدٌ قديمٌ في البصرة عند المغرب، أعمدةٌ حجرية، وسماءٌ هادئة. مشهد رمزي.",
+              "paragraphs": [
+                "بقيَ اسمُ طلحةَ في قلوبِ المسلمينَ. كانوا يذكرونَ كرمَهُ، وثباتَهُ في أُحدٍ، وحمايتَهُ للنبيِّ ﷺ. وكانوا يُعلّمونَ أولادَهُم أنّ طلحةَ كانَ من العشرةِ المبشّرينَ بالجنةِ.",
+                "لم يتركْ طلحةُ مالًا ولا مُلكًا، بل تركَ سيرةَ رجلٍ أنفقَ مالَهُ في سبيلِ اللهِ، وحمى النبيَّ ﷺ بجسدِهِ. وكانَ يقولُ: إنّي لا أُريدُ من الدنيا إلا ما يُعينُني على طاعةِ اللهِ.",
+                "كانَ طلحةُ يُحبُّ النبيَّ ﷺ حبًّا شديدًا. وكانَ يبكي إذا تذكّرَ أيّامَهُ معَهُ. وكانَ يقولُ: ما رأيتُ أحدًا أرحمَ ولا أعدلَ من رسولِ اللهِ ﷺ. وكانَ يُوصي الناسَ بالتمسّكِ بسنّتِهِ.",
+                "ذهبَ طلحةُ، وبقيَ لقبُهُ: طلحةُ الخيرِ. وكانتْ حياتُهُ تُذكّرُ الناسَ بأنّ المالَ لا يُشترى بهِ الجنةُ، بل يُنفقُ في سبيلِ اللهِ. وكانَ رجلًا عظيمًا، لكنّهُ ظلّ يرى نفسَهُ عبدًا صغيرًا بينَ يديِ اللهِ."
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "text": "صحيح البخاري — فضائل طلحة بن عبيد الله.",
+              "grade": "صحيح"
+            },
+            {
+              "text": "صحيح مسلم — حديث العشرة المبشرين بالجنة.",
+              "grade": "صحيح"
+            },
+            {
+              "text": "سيرة ابن هشام — ثبات طلحة في أُحد.",
+              "grade": "سيرة مشهورة"
+            },
+            {
+              "text": "رجال حول الرسول — خالد محمد خالد، فصل طلحة بن عبيد الله، للاستئناس الأدبي.",
+              "grade": "سيرة مشهورة"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "zubayr-ibn-al-awwam",
+      "name": "الزبير بن العوام",
+      "subtitle": "حَواري النبي... وأول من سلّ سيفه في الإسلام",
+      "cover": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itit2Y7ZiNin2LHZiiDYp9mE2YbYqNmKIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjM2Y1YTUyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTU3OTRhIi8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9InIiIGN4PSI1MCUiIGN5PSIzNSUiIHI9IjY1JSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMjQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI2cpIi8+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjcikiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNDQiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xOCIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI2MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjEyIi8+PHBhdGggZD0iTTAgMzMwUTE0NSAyNzQgMjg4IDMzMFQ1OTAgMzMwVDgwMCAzMDhWNDUwSDBaIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTAiLz48cGF0aCBkPSJNMCAzNzBRMTc1IDMyMyAzNTUgMzcyVDgwMCAzNTBWNDUwSDBaIiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMDciLz48Zz48cmVjdCB4PSIzMzAiIHk9IjIyMCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii42IiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNMzMwIDI1MGgxNDBNNDAwIDIyMHYxMTUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PHBhdGggZD0iTTcwIDM5MGg2NjAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPjx0ZXh0IHg9IjQwMCIgeT0iNDIzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9Ii44IiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGRpcmVjdGlvbj0icnRsIj7YrdmO2YjYp9ix2Yog2KfZhNmG2KjZijwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+      "grave_or_site": {
+        "name": "وادي السباع قرب البصرة",
+        "type": "موقع تاريخي/مقبرة",
+        "note": "توفي الزبير بن العوام رضي الله عنه سنة 36 هـ قرب البصرة، ودُفن في وادي السباع.",
+        "wikimedia_search": "Wadi al-Sibaa"
+      },
+      "levels": {
+        "primary": {
+          "label": "المستوى الابتدائي",
+          "chapters": [
+            {
+              "title": "حَواري النبي",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itit2Y7ZiNin2LHZiiDYp9mE2YbYqNmKIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjM2Y1YTUyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTc3YzRhIi8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9InIiIGN4PSI1MCUiIGN5PSIzNSUiIHI9IjY1JSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMjQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI2cpIi8+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjcikiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNDQiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xOCIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI2MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjEyIi8+PHBhdGggZD0iTTAgMzMwUTE0NSAyNzQgMjg4IDMzMFQ1OTAgMzMwVDgwMCAzMDhWNDUwSDBaIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTAiLz48cGF0aCBkPSJNMCAzNzBRMTc1IDMyMyAzNTUgMzcyVDgwMCAzNTBWNDUwSDBaIiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMDciLz48Zz48cmVjdCB4PSIzMzAiIHk9IjIyMCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIxMTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii42IiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNMzMwIDI1MGgxNDBNNDAwIDIyMHYxMTUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PHBhdGggZD0iTTcwIDM5MGg2NjAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPjx0ZXh0IHg9IjQwMCIgeT0iNDIzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9Ii44IiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGRpcmVjdGlvbj0icnRsIj7YrdmO2YjYp9ix2Yog2KfZhNmG2KjZijwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+              "imageCaption": "الكعبة في مكة القديمة، حصىً في الفناء، وضوءُ شمسٍ على الحجر. مشهد رمزي.",
+              "paragraphs": [
+                "كانَ الزبيرُ بنُ العوامِ ابنَ عمّةِ النبيِّ ﷺ، صفيةَ بنتِ عبدِ المطلبِ. وكانَ من السابقينَ إلى الإسلامِ. أسلمَ وهوَ صغيرٌ، وكانَ من أوائلِ من دخلوا في الإسلامِ.",
+                "كانَ الزبيرُ أولَ من سلَّ سيفَهُ في الإسلامِ. وكانَ شجاعًا، قويَّ البدنِ، سريعَ الحركةِ. وكانَ النبيُّ ﷺ يُحبُّهُ، ويقولُ: إنّ لكلِّ نبيٍّ حَواريًّا، وحَواريَّ الزبيرُ.",
+                "كانَ الزبيرُ من الذينَ عُذّبوا في مكةَ. وكانَ لا يخافُ في اللهِ لومةَ لائمٍ. وكانَ يقولُ: إنّي لأُريدُ أن أكونَ من أهلِ الجنةِ. وكانَ يُنفقُ من مالِهِ في سبيلِ اللهِ.",
+                "هاجرَ الزبيرُ إلى الحبشةِ، ثمّ إلى المدينةِ. وكانَ من الذينَ شهدوا بدرًا وأُحدًا والخندقَ وسائرَ المشاهدِ. وكانَ في المعركةِ ثابتًا، لا يخافُ. وكانَ يقولُ: إنّي لأُحبُّ أن أُقاتلَ في سبيلِ اللهِ حتى أُقتلَ."
+              ]
+            },
+            {
+              "title": "أول من سلّ سيفه",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itij2YjZhCDZhdmGINiz2YTZkSDYs9mK2YHZhyI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzQ1NTM0NyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E1Nzk0YSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNTAlIiBjeT0iMzUlIiByPSI2NSUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI3IpIi8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjQ0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTgiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIvPjxwYXRoIGQ9Ik0wIDMzMFExNDUgMjc0IDI4OCAzMzBUNTkwIDMzMFQ4MDAgMzA4VjQ1MEgwWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEwIi8+PHBhdGggZD0iTTAgMzcwUTE3NSAzMjMgMzU1IDM3MlQ4MDAgMzUwVjQ1MEgwWiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjA3Ii8+PGc+PHBhdGggZD0iTTMzMCAzNDAgNTAwIDE3ME00NzAgMTY1bDMwIDMwTTMxMCAzMjBsNTAgNTBNMzQwIDI5MGw4MCA4MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjU1IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz48cGF0aCBkPSJNNzAgMzkwaDY2MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHRleHQgeD0iNDAwIiB5PSI0MjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjgiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxOSIgZGlyZWN0aW9uPSJydGwiPtij2YjZhCDZhdmGINiz2YTZkSDYs9mK2YHZhzwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+              "imageCaption": "سيفٌ قديمٌ على صخرةٍ في الصحراء، وضوءُ شمسٍ قوي، وسماءٌ صافية. مشهد رمزي.",
+              "paragraphs": [
+                "كانَ الزبيرُ أولَ من سلَّ سيفَهُ في الإسلامِ. وكانَ ذلكَ حينَ سمعَ أنّ النبيَّ ﷺ قد قُتلَ، فخرجَ بسيفِهِ، فوجدَ النبيَّ ﷺ حيًّا. ففرحَ، وأغمدَ سيفَهُ.",
+                "كانَ الزبيرُ من الذينَ شهدوا بدرًا. وكانَ عليهِ عمامةٌ صفراءُ. وكانَ يُقاتلُ بيدٍ قويّةٍ، وقلبٍ ثابتٍ. وكانَ يقولُ: إنّي لأُريدُ أن أُقاتلَ في سبيلِ اللهِ حتى أُقتلَ.",
+                "كانَ الزبيرُ من الذينَ شهدوا فتحَ مصرَ. وكانَ من الذينَ تسلّقوا سورَ بابليونَ، وفتحوا المدينةَ. وكانَ يقولُ: إنّي لأُحبُّ الجهادَ، ولا أَخافُ الموتَ.",
+                "كانَ الزبيرُ من العشرةِ المبشّرينَ بالجنةِ. وكانَ من أصحابِ الشورى الذينَ اختارَهُم عمرُ. وكانَ يقولُ: إنّي لا أُريدُ من الدنيا إلا ما يُعينُني على طاعةِ اللهِ."
+              ]
+            },
+            {
+              "title": "الهجرة",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itin2YTZh9is2LHYqSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzNlNTg1MyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E2N2M0YSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNTAlIiBjeT0iMzUlIiByPSI2NSUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI3IpIi8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjQ0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTgiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIvPjxwYXRoIGQ9Ik0wIDMzMFExNDUgMjc0IDI4OCAzMzBUNTkwIDMzMFQ4MDAgMzA4VjQ1MEgwWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEwIi8+PHBhdGggZD0iTTAgMzcwUTE3NSAzMjMgMzU1IDM3MlQ4MDAgMzUwVjQ1MEgwWiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjA3Ii8+PGc+PHBhdGggZD0iTTI2MCAzMzBRNDAwIDIwNSA1NDAgMzMwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTMzMCAzMDVoODBNMzUyIDI4NWg0MiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjI4IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PHBhdGggZD0iTTcwIDM5MGg2NjAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPjx0ZXh0IHg9IjQwMCIgeT0iNDIzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9Ii44IiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGRpcmVjdGlvbj0icnRsIj7Yp9mE2YfYrNix2Kk8L3RleHQ+PHBhdGggZD0iTTUyIDUyaDQyTTUyIDUydjQyTTc0OCAzNTZ2NDJoLTQyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjwvc3ZnPg==",
+              "imageCaption": "طريقٌ صحراويٌّ بين مكة والمدينة عند الفجر، صخورٌ وأثرُ قافلةٍ، وسماءٌ وردية. مشهد رمزي.",
+              "paragraphs": [
+                "هاجرَ الزبيرُ إلى الحبشةِ، ثمّ إلى المدينةِ. وكانَ من الذينَ تركوا بيوتَهُم وأموالَهُم في مكةَ. وكانَ يرى أنّ الهجرةَ ليستْ خسارةً، بل ربحًا في الدينِ.",
+                "في المدينةِ، شاركَ الزبيرُ في بناءِ المجتمعِ المسلمِ. وكانَ من الذينَ شهدوا بدرًا. وكانَ في المعركةِ ثابتًا، لا يخافُ. وكانَ يقولُ: إنّي لأُريدُ أن أُقاتلَ في سبيلِ اللهِ حتى أُقتلَ.",
+                "كانَ الزبيرُ يُحبُّ النبيَّ ﷺ حبًّا شديدًا. وكانَ يخدمُهُ، ويُقاتلُ معَهُ. وكانَ يقولُ: ما رأيتُ أحدًا أرحمَ ولا أعدلَ من رسولِ اللهِ ﷺ.",
+                "كانَ الزبيرُ من الذينَ عرفوا قيمةَ الصبرِ. وكانَ يقولُ: إنّ الصبرَ نصفُ الإيمانِ. وكانَ يرى أنّ المسلمَ يجبُ أن يصبرَ على الأذى، وأن يُقابِلَ الإساءةَ بالإحسانِ."
+              ]
+            },
+            {
+              "title": "مصر",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItmF2LXYsSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzRiNTI0MyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E0Nzk0OSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNTAlIiBjeT0iMzUlIiByPSI2NSUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI3IpIi8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjQ0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTgiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIvPjxwYXRoIGQ9Ik0wIDMzMFExNDUgMjc0IDI4OCAzMzBUNTkwIDMzMFQ4MDAgMzA4VjQ1MEgwWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEwIi8+PHBhdGggZD0iTTAgMzcwUTE3NSAzMjMgMzU1IDM3MlQ4MDAgMzUwVjQ1MEgwWiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjA3Ii8+PGc+PHBhdGggZD0iTTI4MCAzMzBWMjQ1aDU1djg1TTM1MCAzMzBWMTk1aDY4djEzNU00MzIgMzMwVjI2MGg0NXY3MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjUiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48cGF0aCBkPSJNNzAgMzkwaDY2MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHRleHQgeD0iNDAwIiB5PSI0MjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjgiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxOSIgZGlyZWN0aW9uPSJydGwiPtmF2LXYsTwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+              "imageCaption": "نهر النيل عند الغروب، قواربٌ خشبية، ونخيلٌ على الضفة، وسماءٌ برتقالية. مشهد رمزي.",
+              "paragraphs": [
+                "شاركَ الزبيرُ في فتحِ مصرَ. وكانَ من الذينَ تسلّقوا سورَ بابليونَ. وكانَ يُقاتلُ بيدٍ قويّةٍ، وقلبٍ ثابتٍ. وكانَ يقولُ: إنّي لأُريدُ أن أُقاتلَ في سبيلِ اللهِ حتى أُقتلَ.",
+                "كانَ الزبيرُ من الذينَ عرفوا قيمةَ الشورى. وكانَ من الستةِ الذينَ اختارَهُم عمرُ للخلافةِ. وكانَ يقولُ: إنّ الأمةَ يجبُ أن تجتمعَ على خليفةٍ واحدٍ.",
+                "في موقعةِ الجملِ، خرجَ الزبيرُ معَ عائشةَ وطلحةَ. وكانَ يرى أنّهُ على حقٍّ. لكنّ المعركةَ كانتْ فتنةً، وسفكَتْ دماءَ المسلمينَ. وكانَ الزبيرُ من الذينَ انسحبوا منها.",
+                "توفّيَ الزبيرُ سنةَ ستٍّ وثلاثينَ للهجرةِ، قربَ البصرةِ. وكانَ عمرُهُ نحوَ سبعٍ وخمسينَ سنةً. وكانَ من العشرةِ المبشّرينَ بالجنةِ. وكانَ قد عاشَ حياةً مليئةً بالجهادِ والعطاءِ."
+              ]
+            },
+            {
+              "title": "وادي السباع",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItmI2KfYr9mKINin2YTYs9io2KfYuSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzRlNTM0MCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E1N2E0OSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNTAlIiBjeT0iMzUlIiByPSI2NSUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI3IpIi8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjQ0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTgiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIvPjxwYXRoIGQ9Ik0wIDMzMFExNDUgMjc0IDI4OCAzMzBUNTkwIDMzMFQ4MDAgMzA4VjQ1MEgwWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEwIi8+PHBhdGggZD0iTTAgMzcwUTE3NSAzMjMgMzU1IDM3MlQ4MDAgMzUwVjQ1MEgwWiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjA3Ii8+PGc+PHBhdGggZD0iTTMwMCAzMzV2LTgycTEwMC05MCAyMDAgMHY4Mk0zNTUgMzM1di01NXE0NS00MCA5MCAwdjU1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNTUiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik00MDAgMTg1di0zMiIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjQ1IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PHBhdGggZD0iTTcwIDM5MGg2NjAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPjx0ZXh0IHg9IjQwMCIgeT0iNDIzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9Ii44IiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGRpcmVjdGlvbj0icnRsIj7ZiNin2K/ZiiDYp9mE2LPYqNin2Lk8L3RleHQ+PHBhdGggZD0iTTUyIDUyaDQyTTUyIDUydjQyTTc0OCAzNTZ2NDJoLTQyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjwvc3ZnPg==",
+              "imageCaption": "وادٍ صحراويٌّ قرب البصرة عند المغرب، صخورٌ ونخيلٌ بعيد، وسماءٌ هادئة. مشهد رمزي.",
+              "paragraphs": [
+                "بقيَ اسمُ الزبيرِ في قلوبِ المسلمينَ. كانوا يذكرونَ شجاعتَهُ، وسبقَهُ إلى الإسلامِ، وحمايتَهُ للنبيِّ ﷺ. وكانوا يُعلّمونَ أولادَهُم أنّ الزبيرَ كانَ حَواريَّ النبيِّ ﷺ.",
+                "لم يتركْ الزبيرُ مالًا ولا مُلكًا، بل تركَ سيرةَ رجلٍ أنفقَ مالَهُ في سبيلِ اللهِ، وقاتلَ حتى الشهادةِ. وكانَ يقولُ: إنّي لا أُريدُ من الدنيا إلا ما يُعينُني على طاعةِ اللهِ.",
+                "كانَ الزبيرُ يُحبُّ النبيَّ ﷺ حبًّا شديدًا. وكانَ يبكي إذا تذكّرَ أيّامَهُ معَهُ. وكانَ يقولُ: ما رأيتُ أحدًا أرحمَ ولا أعدلَ من رسولِ اللهِ ﷺ. وكانَ يُوصي الناسَ بالتمسّكِ بسنّتِهِ.",
+                "ذهبَ الزبيرُ، وبقيَ لقبُهُ: حَواريُّ النبيِّ ﷺ. وكانتْ حياتُهُ تُذكّرُ الناسَ بأنّ الشجاعةَ ليستْ في القتالِ فقط، بل في الطاعةِ والتواضعِ. وكانَ رجلًا عظيمًا، لكنّهُ ظلّ يرى نفسَهُ عبدًا صغيرًا بينَ يديِ اللهِ."
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "text": "صحيح البخاري — فضائل الزبير بن العوام وحواريه.",
+              "grade": "صحيح"
+            },
+            {
+              "text": "صحيح مسلم — حديث العشرة المبشرين بالجنة.",
+              "grade": "صحيح"
+            },
+            {
+              "text": "سيرة ابن هشام — هجرة الزبير ومشاهده.",
+              "grade": "سيرة مشهورة"
+            },
+            {
+              "text": "رجال حول الرسول — خالد محمد خالد، فصل الزبير بن العوام، للاستئناس الأدبي.",
+              "grade": "سيرة مشهورة"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "khubayb-ibn-adi",
+      "name": "خبيب بن عدي",
+      "subtitle": "شهيد الشباب... وأول من سنّ الركعتين عند القتل",
+      "cover": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItmF2YYg2KfZhNij2YbYtdin2LEiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMzZjViNGUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhNTc5NGEiLz48L2xpbmVhckdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0iciIgY3g9IjUwJSIgY3k9IjM1JSIgcj0iNjUlIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjZykiLz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNyKSIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI0NCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE4Ii8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjYxIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTIiLz48cGF0aCBkPSJNMCAzMzBRMTQ1IDI3NCAyODggMzMwVDU5MCAzMzBUODAwIDMwOFY0NTBIMFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xMCIvPjxwYXRoIGQ9Ik0wIDM3MFExNzUgMzIzIDM1NSAzNzJUODAwIDM1MFY0NTBIMFoiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4wNyIvPjxnPjxwYXRoIGQ9Ik00MDAgMzUwVjIxNSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjYiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik00MDAgMjIwcS03Mi00NS0xMTUgOE00MDAgMjIwcTcyLTQ1IDExNSA4TTQwMCAyMTVxLTQ1LTcwLTk1LTU0TTQwMCAyMTVxNDUtNzAgOTUtNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii41IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PHBhdGggZD0iTTcwIDM5MGg2NjAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPjx0ZXh0IHg9IjQwMCIgeT0iNDIzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9Ii44IiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGRpcmVjdGlvbj0icnRsIj7ZhdmGINin2YTYo9mG2LXYp9ixPC90ZXh0PjxwYXRoIGQ9Ik01MiA1Mmg0Mk01MiA1MnY0Mk03NDggMzU2djQyaC00MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=",
+      "grave_or_site": {
+        "name": "موقع التنعيم قرب مكة",
+        "type": "موقع تاريخي",
+        "note": "قُتل خبيب بن عدي رضي الله عنه صبرًا في التنعيم خارج حرم مكة، ولا يُعرف له قبر مفرد متيقن.",
+        "wikimedia_search": "Al-Tan'im"
+      },
+      "levels": {
+        "primary": {
+          "label": "المستوى الابتدائي",
+          "chapters": [
+            {
+              "title": "من الأنصار",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItmF2YYg2KfZhNij2YbYtdin2LEiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMzZjViNGUiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhNzdiNDkiLz48L2xpbmVhckdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0iciIgY3g9IjUwJSIgY3k9IjM1JSIgcj0iNjUlIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjZykiLz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNyKSIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI0NCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE4Ii8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjYxIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTIiLz48cGF0aCBkPSJNMCAzMzBRMTQ1IDI3NCAyODggMzMwVDU5MCAzMzBUODAwIDMwOFY0NTBIMFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xMCIvPjxwYXRoIGQ9Ik0wIDM3MFExNzUgMzIzIDM1NSAzNzJUODAwIDM1MFY0NTBIMFoiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4wNyIvPjxnPjxwYXRoIGQ9Ik00MDAgMzUwVjIxNSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjYiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik00MDAgMjIwcS03Mi00NS0xMTUgOE00MDAgMjIwcTcyLTQ1IDExNSA4TTQwMCAyMTVxLTQ1LTcwLTk1LTU0TTQwMCAyMTVxNDUtNzAgOTUtNTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii41IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+PHBhdGggZD0iTTcwIDM5MGg2NjAiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xOCIvPjx0ZXh0IHg9IjQwMCIgeT0iNDIzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9Ii44IiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGRpcmVjdGlvbj0icnRsIj7ZhdmGINin2YTYo9mG2LXYp9ixPC90ZXh0PjxwYXRoIGQ9Ik01MiA1Mmg0Mk01MiA1MnY0Mk03NDggMzU2djQyaC00MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=",
+              "imageCaption": "بساتين نخيلٍ في يثرب عند الفجر، بيوتٌ من طين، وطريقٌ ترابي. مشهد رمزي.",
+              "paragraphs": [
+                "كانَ خبيبُ بنُ عديٍّ من الأنصارِ، من الأوسِ. وكانَ من أوائلِ من أسلمَ في المدينةِ. وكانَ من الذينَ شهدوا بدرًا. وكانَ رجلًا شجاعًا، صبورًا، قويَّ الإيمانِ.",
+                "كانَ خبيبٌ يُحبُّ النبيَّ ﷺ حبًّا شديدًا. وكانَ يخدمُهُ، ويُقاتلُ معَهُ. وكانَ يقولُ: إنّي لأُريدُ أن أكونَ من أهلِ الجنةِ. وكانَ لا يخافُ الموتَ.",
+                "كانَ خبيبٌ من الذينَ عرفوا قيمةَ العلمِ. وكانَ يُعلّمُ الناسَ القرآنَ. وكانَ يجلسُ إليهِم، ويُقرئُهُم. وكانَ يقولُ: إنّ القرآنَ نورٌ، فمن تعلّمَهُ نفعَهُ.",
+                "كانَ خبيبٌ من الذينَ عرفوا قيمةَ الصبرِ. وكانَ يقولُ: إنّ الصبرَ نصفُ الإيمانِ. وكانَ يرى أنّ المسلمَ يجبُ أن يصبرَ على الأذى، وأن يُقابِلَ الإساءةَ بالإحسانِ."
+              ]
+            },
+            {
+              "title": "بعث الرجيع",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itio2LnYqyDYp9mE2LHYrNmK2LkiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM0NTUzNDciLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhNTc5NGEiLz48L2xpbmVhckdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0iciIgY3g9IjUwJSIgY3k9IjM1JSIgcj0iNjUlIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjZykiLz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNyKSIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI0NCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE4Ii8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjYxIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTIiLz48cGF0aCBkPSJNMCAzMzBRMTQ1IDI3NCAyODggMzMwVDU5MCAzMzBUODAwIDMwOFY0NTBIMFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xMCIvPjxwYXRoIGQ9Ik0wIDM3MFExNzUgMzIzIDM1NSAzNzJUODAwIDM1MFY0NTBIMFoiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4wNyIvPjxnPjxwYXRoIGQ9Ik0yNjAgMzMwUTQwMCAyMDUgNTQwIDMzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjUiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0zMzAgMzA1aDgwTTM1MiAyODVoNDIiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4yOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPjxwYXRoIGQ9Ik03MCAzOTBoNjYwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTgiLz48dGV4dCB4PSI0MDAiIHk9IjQyMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIuOCIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE5IiBkaXJlY3Rpb249InJ0bCI+2KjYudirINin2YTYsdis2YrYuTwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+              "imageCaption": "طريقٌ صحراويٌّ بين مكة والمدينة عند الغروب، صخورٌ وأثرُ قافلة، وسماءٌ برتقالية. مشهد رمزي.",
+              "paragraphs": [
+                "أرسلَ النبيُّ ﷺ عشرةً من أصحابِهِ ليتعلّموا القرآنَ، ويُعلّموا الناسَ. وكانَ خبيبٌ من بينِهِم. وكانَ أميرُهُم عاصمَ بنَ ثابتٍ. وكانوا يُريدونَ أن يُعلّموا قبيلةً من العربِ.",
+                "لكنّ القبيلةَ غدرتْ بهِم. فقتلوا بعضَهُم، وأسروا خبيبًا وزيدَ بنَ الدثنةَ. ثمّ باعوهُما في مكةَ. فاشتراهُ بنو الحارثِ بنِ عامرٍ، لأنّ خبيبًا كانَ قد قتلَ أحدَ أجدادِهِم في بدرٍ.",
+                "حبسَ بنو الحارثِ خبيبًا في بيتٍ. وكانوا يُعذّبونَهُ، ويُحاولونَ أن يفتنوهُ عن دينِهِ. لكنّهُ لم يتراجعْ. وكانَ يقولُ: لو أعطوني الدنيا كلَّها على أن أُشرِكَ باللهِ ما فعلتُ.",
+                "كانَ خبيبٌ يُصلّي في حبسِهِ. وكانَ يُكثرُ من الدعاءِ. وكانَ يقولُ: اللهمّ إنّي أُريدُ أن أُقتلَ في سبيلِكَ. وكانَ لا يخافُ الموتَ، لأنّهُ كانَ يرى أنّ الحياةَ الحقيقيةَ هيَ في طاعةِ اللهِ."
+              ]
+            },
+            {
+              "title": "الركعتان",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itin2YTZgtix2KLZhiI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzNlNTg1MyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E2N2M0YSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNTAlIiBjeT0iMzUlIiByPSI2NSUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI3IpIi8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjQ0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTgiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIvPjxwYXRoIGQ9Ik0wIDMzMFExNDUgMjc0IDI4OCAzMzBUNTkwIDMzMFQ4MDAgMzA4VjQ1MEgwWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEwIi8+PHBhdGggZD0iTTAgMzcwUTE3NSAzMjMgMzU1IDM3MlQ4MDAgMzUwVjQ1MEgwWiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjA3Ii8+PGc+PHBhdGggZD0iTTMyMCAyMzVxODAtMzAgMTYwIDB2MTAwcS04MC0zMC0xNjAgMFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii42IiBzdHJva2Utd2lkdGg9IjMiLz48cGF0aCBkPSJNNDAwIDIzNXYxMDBNMzUwIDI1NWgzNU00MTUgMjU1aDM1IiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMyIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjxwYXRoIGQ9Ik03MCAzOTBoNjYwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTgiLz48dGV4dCB4PSI0MDAiIHk9IjQyMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIuOCIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE5IiBkaXJlY3Rpb249InJ0bCI+2KfZhNmC2LHYotmGPC90ZXh0PjxwYXRoIGQ9Ik01MiA1Mmg0Mk01MiA1MnY0Mk03NDggMzU2djQyaC00MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=",
+              "imageCaption": "مصحفٌ مفتوحٌ على حصيرٍ، وضوءٌ من نافذة، وسكينة. مشهد رمزي.",
+              "paragraphs": [
+                "لمّا أرادَ بنو الحارثِ قتلَ خبيبٍ، أخرجوهُ إلى التنعيمِ، خارجَ حرمِ مكةَ. فقالَ لهُم: دعوني أُصلّي ركعتينِ. فأذنوا لهُ. فصلّى ركعتينِ، ثمّ قالَ: لولا أن تظنّوا أنّي أطيلُ الصلاةَ جزعًا من الموتِ، لزدتُ.",
+                "كانَ خبيبٌ أوّلَ من سنَّ الركعتينِ عند القتلِ. وكانَ يُصلّي بخشوعٍ، وقلبٍ ثابتٍ. وكانَ يقولُ: اللهمّ إنّي أُريدُ أن أُقتلَ في سبيلِكَ. وكانَ لا يخافُ الموتَ.",
+                "لمّا أرادوا قتلَهُ، قالَ: إنّي أُحبُّ أن أُوصيَ بشيءٍ. ثمّ قالَ: إنّي أُريدُ أن أُدفنَ في مكانٍ يُعرفُ. وكانَ يُريدُ أن يُذكرَ. وكانَ يقولُ: إنّي لأرجو أن أكونَ من الشهداءِ.",
+                "قُتلَ خبيبٌ صبرًا في التنعيمِ. وكانَ عمرُهُ نحوَ أربعينَ سنةً. وكانَ قد عاشَ حياةً مليئةً بالجهادِ والعلمِ. وكانَ يقولُ: إنّي لأُريدُ أن أكونَ من أهلِ الجنةِ."
+              ]
+            },
+            {
+              "title": "الدعاء",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itin2YTYsdmD2LnYqtin2YYiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM0YjUyNDMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhNDc5NDkiLz48L2xpbmVhckdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0iciIgY3g9IjUwJSIgY3k9IjM1JSIgcj0iNjUlIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjZykiLz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNyKSIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI0NCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE4Ii8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjYxIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTIiLz48cGF0aCBkPSJNMCAzMzBRMTQ1IDI3NCAyODggMzMwVDU5MCAzMzBUODAwIDMwOFY0NTBIMFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xMCIvPjxwYXRoIGQ9Ik0wIDM3MFExNzUgMzIzIDM1NSAzNzJUODAwIDM1MFY0NTBIMFoiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4wNyIvPjxnPjxwYXRoIGQ9Ik00MDAgMTY1djM4TTM1NSAyMTVoOTBsLTEzIDEwMGgtNjRaIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNTUiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0zNzIgMjM1aDU2TTM2OCAyNzVoNjQiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPjxwYXRoIGQ9Ik03MCAzOTBoNjYwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTgiLz48dGV4dCB4PSI0MDAiIHk9IjQyMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIuOCIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE5IiBkaXJlY3Rpb249InJ0bCI+2KfZhNix2YPYudiq2KfZhjwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+              "imageCaption": "مصباحٌ صغيرٌ في ليلٍ هادئ، وسجادةُ صلاةٍ، ونافذةٌ على نجوم. مشهد رمزي.",
+              "paragraphs": [
+                "كانَ خبيبٌ يُكثرُ من الدعاءِ في حبسِهِ. وكانَ يقولُ: اللهمّ إنّي أُريدُ أن أُقتلَ في سبيلِكَ. وكانَ لا يخافُ الموتَ، لأنّهُ كانَ يرى أنّ الحياةَ الحقيقيةَ هيَ في طاعةِ اللهِ.",
+                "كانَ خبيبٌ يُحبُّ النبيَّ ﷺ حبًّا شديدًا. وكانَ يبكي إذا تذكّرَ أيّامَهُ معَهُ. وكانَ يقولُ: ما رأيتُ أحدًا أرحمَ ولا أعدلَ من رسولِ اللهِ ﷺ. وكانَ يُوصي الناسَ بالتمسّكِ بسنّتِهِ.",
+                "كانَ خبيبٌ من الذينَ عرفوا قيمةَ الصبرِ. وكانَ يقولُ: إنّ الصبرَ نصفُ الإيمانِ. وكانَ يرى أنّ المسلمَ يجبُ أن يصبرَ على الأذى، وأن يُقابِلَ الإساءةَ بالإحسانِ.",
+                "كانَ خبيبٌ يُحبُّ أن يُذكرَ بالخيرِ. وكانَ يقولُ: إنّي لأرجو أن أكونَ من الشهداءِ. وكانَ يرى أنّ الشهادةَ ليستْ نهايةً، بل بدايةٌ."
+              ]
+            },
+            {
+              "title": "التنعيم",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itin2YTYqtmG2LnZitmFIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjNGU1MzQwIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTU3YTQ5Ii8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9InIiIGN4PSI1MCUiIGN5PSIzNSUiIHI9IjY1JSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMjQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI2cpIi8+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjcikiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNDQiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xOCIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI2MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjEyIi8+PHBhdGggZD0iTTAgMzMwUTE0NSAyNzQgMjg4IDMzMFQ1OTAgMzMwVDgwMCAzMDhWNDUwSDBaIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTAiLz48cGF0aCBkPSJNMCAzNzBRMTc1IDMyMyAzNTUgMzcyVDgwMCAzNTBWNDUwSDBaIiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMDciLz48Zz48cGF0aCBkPSJNMzAwIDMzNXYtODJxMTAwLTkwIDIwMCAwdjgyTTM1NSAzMzV2LTU1cTQ1LTQwIDkwIDB2NTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii41NSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTQwMCAxODV2LTMyIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNDUiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48cGF0aCBkPSJNNzAgMzkwaDY2MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHRleHQgeD0iNDAwIiB5PSI0MjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjgiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxOSIgZGlyZWN0aW9uPSJydGwiPtin2YTYqtmG2LnZitmFPC90ZXh0PjxwYXRoIGQ9Ik01MiA1Mmg0Mk01MiA1MnY0Mk03NDggMzU2djQyaC00MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=",
+              "imageCaption": "أرضُ التنعيم قرب مكة عند الغروب، صخورٌ ونخيلٌ بعيد، وسماءٌ هادئة. مشهد رمزي.",
+              "paragraphs": [
+                "بقيَ اسمُ خبيبٍ في قلوبِ المسلمينَ. كانوا يذكرونَ صبرَهُ، وصلاتَهُ، وثباتَهُ على دينِهِ. وكانوا يُعلّمونَ أولادَهُم أنّ خبيبًا كانَ من الذينَ قالوا الحقَّ حتى الموتِ.",
+                "لم يتركْ خبيبٌ مالًا ولا مُلكًا، بل تركَ سيرةَ رجلٍ صبرَ على العذابِ، ولم يتركْ دينَهُ. وكانَ يقولُ: إنّي لا أُريدُ من الدنيا إلا ما يُعينُني على طاعةِ اللهِ.",
+                "كانَ خبيبٌ يُحبُّ النبيَّ ﷺ حبًّا شديدًا. وكانَ يُوصي الناسَ بالتمسّكِ بسنّتِهِ. وكانَ يقولُ: ما رأيتُ أحدًا أرحمَ ولا أعدلَ من رسولِ اللهِ ﷺ.",
+                "ذهبَ خبيبٌ، وبقيَ أثرُهُ. وكانتْ حياتُهُ تُذكّرُ الناسَ بأنّ الإيمانَ الحقيقيَّ هوَ الذي يثبتُ عندَ الشدّةِ. وكانَ رجلًا عظيمًا، لكنّهُ ظلّ يرى نفسَهُ عبدًا صغيرًا بينَ يديِ اللهِ."
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "text": "صحيح البخاري — حديث بعث الرجيع وقتل خبيب.",
+              "grade": "صحيح"
+            },
+            {
+              "text": "سيرة ابن هشام — قصة خبيب بن عدي.",
+              "grade": "سيرة مشهورة"
+            },
+            {
+              "text": "الطبقات الكبرى لابن سعد — ترجمة خبيب بن عدي.",
+              "grade": "سيرة مشهورة"
+            },
+            {
+              "text": "رجال حول الرسول — خالد محمد خالد، فصل خبيب بن عدي، للاستئناس الأدبي.",
+              "grade": "سيرة مشهورة"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "umayr-ibn-sad",
+      "name": "عمير بن سعد",
+      "subtitle": "الغلام الصادق... وأمير حمص الزاهد",
+      "cover": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItmB2KrZiSDYp9mE2KPZhti12KfYsSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzNmNWI0ZSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E1Nzk0YSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNTAlIiBjeT0iMzUlIiByPSI2NSUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI3IpIi8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjQ0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTgiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIvPjxwYXRoIGQ9Ik0wIDMzMFExNDUgMjc0IDI4OCAzMzBUNTkwIDMzMFQ4MDAgMzA4VjQ1MEgwWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEwIi8+PHBhdGggZD0iTTAgMzcwUTE3NSAzMjMgMzU1IDM3MlQ4MDAgMzUwVjQ1MEgwWiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjA3Ii8+PGc+PHBhdGggZD0iTTQwMCAzNTBWMjE1IiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTQwMCAyMjBxLTcyLTQ1LTExNSA4TTQwMCAyMjBxNzItNDUgMTE1IDhNNDAwIDIxNXEtNDUtNzAtOTUtNTRNNDAwIDIxNXE0NS03MCA5NS01NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjUiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48cGF0aCBkPSJNNzAgMzkwaDY2MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHRleHQgeD0iNDAwIiB5PSI0MjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjgiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxOSIgZGlyZWN0aW9uPSJydGwiPtmB2KrZiSDYp9mE2KPZhti12KfYsTwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+      "grave_or_site": {
+        "name": "موقع تاريخي بالمدينة المنورة",
+        "type": "موقع تاريخي/مقبرة",
+        "note": "توفي عمير بن سعد رضي الله عنه في خلافة عمر بن الخطاب بضواحي المدينة، ودُفن بها.",
+        "wikimedia_search": "Medina"
+      },
+      "levels": {
+        "primary": {
+          "label": "المستوى الابتدائي",
+          "chapters": [
+            {
+              "title": "فتى الأنصار",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9ItmB2KrZiSDYp9mE2KPZhti12KfYsSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzNmNWI0ZSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E3N2I0OSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNTAlIiBjeT0iMzUlIiByPSI2NSUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI3IpIi8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjQ0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTgiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIvPjxwYXRoIGQ9Ik0wIDMzMFExNDUgMjc0IDI4OCAzMzBUNTkwIDMzMFQ4MDAgMzA4VjQ1MEgwWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEwIi8+PHBhdGggZD0iTTAgMzcwUTE3NSAzMjMgMzU1IDM3MlQ4MDAgMzUwVjQ1MEgwWiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjA3Ii8+PGc+PHBhdGggZD0iTTQwMCAzNTBWMjE1IiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNiIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHBhdGggZD0iTTQwMCAyMjBxLTcyLTQ1LTExNSA4TTQwMCAyMjBxNzItNDUgMTE1IDhNNDAwIDIxNXEtNDUtNzAtOTUtNTRNNDAwIDIxNXE0NS03MCA5NS01NCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjUiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48cGF0aCBkPSJNNzAgMzkwaDY2MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHRleHQgeD0iNDAwIiB5PSI0MjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjgiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxOSIgZGlyZWN0aW9uPSJydGwiPtmB2KrZiSDYp9mE2KPZhti12KfYsTwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+              "imageCaption": "بساتين نخيلٍ في يثرب عند الفجر، بيوتٌ من طين، وطريقٌ ترابي. مشهد رمزي.",
+              "paragraphs": [
+                "كانَ عميرُ بنُ سعدٍ من الأنصارِ، من الأوسِ. وكانَ غلامًا حينَ بايعَ النبيَّ ﷺ. وكانَ صغيرَ السنِّ، لكنّهُ كانَ كبيرَ العقلِ. وكانَ يُحبُّ النبيَّ ﷺ حبًّا شديدًا.",
+                "كانَ عميرٌ صادقًا، لا يُخفي ما في قلبِهِ. وكانَ يُحبُّ الحقَّ، ويكرهُ الباطلَ. وكانَ يقولُ: إنّ الصدقَ نجاةٌ، والكذبَ هلاكٌ. وكانَ يرى أنّ المسلمَ يجبُ أن يقولَ الحقَّ ولو على نفسِهِ.",
+                "كانَ عميرٌ من الذينَ عرفوا قيمةَ العلمِ. وكانَ يجلسُ إلى النبيِّ ﷺ، ويستمعُ إليهِ. وكانَ يقولُ: إنّ العلمَ نورٌ، والجهلَ ظلمةٌ. وكانَ يرى أنّ المسلمَ يجبُ أن يتعلّمَ، ولو كانَ صغيرًا.",
+                "كانَ عميرٌ من الذينَ عرفوا قيمةَ الصبرِ. وكانَ يقولُ: إنّ الصبرَ نصفُ الإيمانِ. وكانَ يرى أنّ المسلمَ يجبُ أن يصبرَ على الأذى، وأن يُقابِلَ الإساءةَ بالإحسانِ."
+              ]
+            },
+            {
+              "title": "الصدق",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itin2YTYtdiv2YIiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM0NTUzNDciLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhNTc5NGEiLz48L2xpbmVhckdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0iciIgY3g9IjUwJSIgY3k9IjM1JSIgcj0iNjUlIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjZykiLz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNyKSIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI0NCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE4Ii8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjYxIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTIiLz48cGF0aCBkPSJNMCAzMzBRMTQ1IDI3NCAyODggMzMwVDU5MCAzMzBUODAwIDMwOFY0NTBIMFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xMCIvPjxwYXRoIGQ9Ik0wIDM3MFExNzUgMzIzIDM1NSAzNzJUODAwIDM1MFY0NTBIMFoiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4wNyIvPjxnPjxwYXRoIGQ9Ik0zMjAgMjM1cTgwLTMwIDE2MCAwdjEwMHEtODAtMzAtMTYwIDBaIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNiIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTQwMCAyMzV2MTAwTTM1MCAyNTVoMzVNNDE1IDI1NWgzNSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjMiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48cGF0aCBkPSJNNzAgMzkwaDY2MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHRleHQgeD0iNDAwIiB5PSI0MjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjgiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxOSIgZGlyZWN0aW9uPSJydGwiPtin2YTYtdiv2YI8L3RleHQ+PHBhdGggZD0iTTUyIDUyaDQyTTUyIDUydjQyTTc0OCAzNTZ2NDJoLTQyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMzUiIHN0cm9rZS13aWR0aD0iMiIvPjwvc3ZnPg==",
+              "imageCaption": "كتابٌ مفتوحٌ على حصيرٍ، وقلمٌ من قصب، وضوءٌ من نافذة. مشهد رمزي.",
+              "paragraphs": [
+                "كانَ عميرٌ صادقًا في قولِهِ. وكانَ لا يُخفي ما يعرفُهُ من الحقِّ. وكانَ يقولُ: إنّ الصدقَ نجاةٌ، والكذبَ هلاكٌ. وكانَ يرى أنّ المسلمَ يجبُ أن يقولَ الحقَّ ولو على نفسِهِ.",
+                "في يومٍ، سمعَ عميرٌ رجلًا يقولُ كلامًا فيهِ إساءةٌ للنبيِّ ﷺ. فذهبَ إلى النبيِّ ﷺ، وأخبرَهُ. فأنكرَ الرجلُ، لكنّ النبيَّ ﷺ عرفَ الصدقَ في وجهِ عميرٍ. فاعترفَ الرجلُ، وتابَ.",
+                "كانَ عميرٌ يُحبُّ النبيَّ ﷺ حبًّا شديدًا. وكانَ يبكي إذا تذكّرَ أيّامَهُ معَهُ. وكانَ يقولُ: ما رأيتُ أحدًا أرحمَ ولا أعدلَ من رسولِ اللهِ ﷺ. وكانَ يُوصي الناسَ بالتمسّكِ بسنّتِهِ.",
+                "كانَ عميرٌ من الذينَ عرفوا قيمةَ الشورى. وكانَ يقولُ: إنّ الأمةَ يجبُ أن تجتمعَ على الحقِّ. وكانَ يرى أنّ المسلمَ يجبُ أن يُشاورَ إخوانَهُ، ولا يستبدَّ برأيِهِ."
+              ]
+            },
+            {
+              "title": "حمص",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itit2YXYtSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzNlNTg1MyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2E2N2M0YSIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJyIiBjeD0iNTAlIiBjeT0iMzUlIiByPSI2NSUiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iLjI0Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNnKSIvPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI3IpIi8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjQ0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTgiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4xMiIvPjxwYXRoIGQ9Ik0wIDMzMFExNDUgMjc0IDI4OCAzMzBUNTkwIDMzMFQ4MDAgMzA4VjQ1MEgwWiIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEwIi8+PHBhdGggZD0iTTAgMzcwUTE3NSAzMjMgMzU1IDM3MlQ4MDAgMzUwVjQ1MEgwWiIgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjA3Ii8+PGc+PHBhdGggZD0iTTI4MCAzMzBWMjQ1aDU1djg1TTM1MCAzMzBWMTk1aDY4djEzNU00MzIgMzMwVjI2MGg0NXY3MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjUiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48cGF0aCBkPSJNNzAgMzkwaDY2MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHRleHQgeD0iNDAwIiB5PSI0MjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjgiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxOSIgZGlyZWN0aW9uPSJydGwiPtit2YXYtTwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+              "imageCaption": "مدينة حمص القديمة عند الغروب، سورٌ حجريٌّ وبابٌ قديم، وسماءٌ برتقالية. مشهد معماري.",
+              "paragraphs": [
+                "في خلافةِ عمرَ بنِ الخطابِ، ولّى عميرًا على حمصَ. وكانَ عميرٌ شابًّا صغيرًا، فخافَ من المنصبِ. وقالَ: يا أميرَ المؤمنينَ، إنّي لا أُريدُ الولايةَ. فقالَ عمرُ: إنّي أُريدُكَ لها.",
+                "ذهبَ عميرٌ إلى حمصَ، فكانَ واليًا عادلًا. وكانَ يعيشُ حياةً بسيطةً، لا يطلبُ مالًا ولا قصرًا. وكانَ يقولُ: إنّ الواليَ يجبُ أن يكونَ أبًا للناسِ، لا سيّدًا عليهِم.",
+                "كانَ عميرٌ يُحبُّ الفقراءَ، ويُساعدُ المحتاجينَ. وكانَ يجلسُ معَهُم، ويسمعُ شكواهُم. وكانَ يقولُ: إنّ القاضيَ الذي لا يرحمُ الناسَ لا يُرحمُ. وكانَ يرى أنّ العدلَ أساسُ الملكِ.",
+                "كانَ عميرٌ من الذينَ عرفوا قيمةَ الزهدِ. وكانَ يقولُ: إنّ الدنيا دارُ ممرٍّ، والآخرةُ دارُ مقرٍّ. وكانَ يرى أنّ الزهدَ ليسَ تركَ العملِ، بل تركُ التعلّقِ بالدنيا."
+              ]
+            },
+            {
+              "title": "الزهد",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itin2YTYstmH2K8iPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiM0YjUyNDMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhNDc5NDkiLz48L2xpbmVhckdyYWRpZW50PjxyYWRpYWxHcmFkaWVudCBpZD0iciIgY3g9IjUwJSIgY3k9IjM1JSIgcj0iNjUlIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmIiBzdG9wLW9wYWNpdHk9Ii4yNCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjZykiLz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjQ1MCIgZmlsbD0idXJsKCNyKSIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI0NCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjE4Ii8+PGNpcmNsZSBjeD0iNjUwIiBjeT0iODgiIHI9IjYxIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTIiLz48cGF0aCBkPSJNMCAzMzBRMTQ1IDI3NCAyODggMzMwVDU5MCAzMzBUODAwIDMwOFY0NTBIMFoiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xMCIvPjxwYXRoIGQ9Ik0wIDM3MFExNzUgMzIzIDM1NSAzNzJUODAwIDM1MFY0NTBIMFoiIGZpbGw9IiMwMDAiIG9wYWNpdHk9Ii4wNyIvPjxnPjxwYXRoIGQ9Ik00MDAgMTY1djM4TTM1NSAyMTVoOTBsLTEzIDEwMGgtNjRaIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNTUiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0zNzIgMjM1aDU2TTM2OCAyNzVoNjQiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9nPjxwYXRoIGQ9Ik03MCAzOTBoNjYwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuMTgiLz48dGV4dCB4PSI0MDAiIHk9IjQyMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZmlsbC1vcGFjaXR5PSIuOCIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE5IiBkaXJlY3Rpb249InJ0bCI+2KfZhNiy2YfYrzwvdGV4dD48cGF0aCBkPSJNNTIgNTJoNDJNNTIgNTJ2NDJNNzQ4IDM1NnY0MmgtNDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii4zNSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+",
+              "imageCaption": "مصباحٌ صغيرٌ في غرفةٍ بسيطة، وسجادةُ صلاةٍ، ونافذةٌ على نجوم. مشهد رمزي.",
+              "paragraphs": [
+                "كانَ عميرٌ زاهدًا في الدنيا. وكانَ يعيشُ بسيطًا، لا يطلبُ مالًا ولا منصبًا. وكانَ يقولُ: إنّ الدنيا دارُ ممرٍّ، والآخرةُ دارُ مقرٍّ. وكانَ يرى أنّ الزهدَ ليسَ تركَ العملِ، بل تركُ التعلّقِ بالدنيا.",
+                "كانَ عميرٌ يُكثرُ من الصلاةِ. وكانَ يقومُ الليلَ، ويقرأُ القرآنَ. وكانَ يقولُ: إنّ الصلاةَ تُقرّبُني من اللهِ. وكانَ يرى أنّ الليلَ وقتٌ للقلبِ، لا للجسدِ.",
+                "كانَ عميرٌ يُحبُّ النبيَّ ﷺ حبًّا شديدًا. وكانَ يبكي إذا تذكّرَ أيّامَهُ معَهُ. وكانَ يقولُ: ما رأيتُ أحدًا أرحمَ ولا أعدلَ من رسولِ اللهِ ﷺ. وكانَ يُوصي الناسَ بالتمسّكِ بسنّتِهِ.",
+                "كانَ عميرٌ من الذينَ عرفوا قيمةَ الصبرِ. وكانَ يقولُ: إنّ الصبرَ نصفُ الإيمانِ. وكانَ يرى أنّ المسلمَ يجبُ أن يصبرَ على الأذى، وأن يُقابِلَ الإساءةَ بالإحسانِ."
+              ]
+            },
+            {
+              "title": "المدينة",
+              "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNDUwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Itin2YTZhdiv2YrZhtipIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjNGU1MzQwIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjYTU3YTQ5Ii8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9InIiIGN4PSI1MCUiIGN5PSIzNSUiIHI9IjY1JSI+PHN0b3Agc3RvcC1jb2xvcj0iI2ZmZiIgc3RvcC1vcGFjaXR5PSIuMjQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmZmYiIHN0b3Atb3BhY2l0eT0iMCIvPjwvcmFkaWFsR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI4MDAiIGhlaWdodD0iNDUwIiBmaWxsPSJ1cmwoI2cpIi8+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI0NTAiIGZpbGw9InVybCgjcikiLz48Y2lyY2xlIGN4PSI2NTAiIGN5PSI4OCIgcj0iNDQiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xOCIvPjxjaXJjbGUgY3g9IjY1MCIgY3k9Ijg4IiByPSI2MSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjEyIi8+PHBhdGggZD0iTTAgMzMwUTE0NSAyNzQgMjg4IDMzMFQ1OTAgMzMwVDgwMCAzMDhWNDUwSDBaIiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTAiLz48cGF0aCBkPSJNMCAzNzBRMTc1IDMyMyAzNTUgMzcyVDgwMCAzNTBWNDUwSDBaIiBmaWxsPSIjMDAwIiBvcGFjaXR5PSIuMDciLz48Zz48cGF0aCBkPSJNMzAwIDMzNXYtODJxMTAwLTkwIDIwMCAwdjgyTTM1NSAzMzV2LTU1cTQ1LTQwIDkwIDB2NTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLW9wYWNpdHk9Ii41NSIgc3Ryb2tlLXdpZHRoPSIzIi8+PHBhdGggZD0iTTQwMCAxODV2LTMyIiBzdHJva2U9IiNmZmYiIHN0cm9rZS1vcGFjaXR5PSIuNDUiIHN0cm9rZS13aWR0aD0iMyIvPjwvZz48cGF0aCBkPSJNNzAgMzkwaDY2MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjE4Ii8+PHRleHQgeD0iNDAwIiB5PSI0MjMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iLjgiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxOSIgZGlyZWN0aW9uPSJydGwiPtin2YTZhdiv2YrZhtipPC90ZXh0PjxwYXRoIGQ9Ik01MiA1Mmg0Mk01MiA1MnY0Mk03NDggMzU2djQyaC00MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4=",
+              "imageCaption": "المدينة المنورة قديمًا عند المغرب، نخيلٌ وبيوتٌ من طين، وسماءٌ هادئة. مشهد رمزي.",
+              "paragraphs": [
+                "في آخرِ حياتِهِ، عادَ عميرٌ إلى المدينةِ. كانَ قد ترك الولايةَ، وعاشَ بسيطًا. وكانَ يجلسُ معَ الناسِ، ويُحدّثُهُم عن النبيِّ ﷺ، وعن أيّامِ الجهادِ.",
+                "توفّيَ عميرٌ في خلافةِ عمرَ بنِ الخطابِ، ودُفنَ بضواحي المدينةِ. كانَ قد عاشَ حياةً قصيرةً، لكنّها كانتْ مليئةً بالعلمِ والزهدِ. ولم يتركْ مالًا كثيرًا، بل تركَ سيرةَ رجلٍ صدقَ معَ اللهِ.",
+                "كانَ الناسُ يذكرونَ عميرًا فيقولونَ: كانَ صادقًا، زاهدًا، عادلًا. وكانوا يُحبّونَهُ لأنّهُ كانَ قريبًا منهُم. وكانَ يقولُ: إنّ خيرَ ما تُخلّفُهُ لأهلِكَ سيرةٌ حسنةٌ.",
+                "ذهبَ عميرٌ، وبقيَ أثرُهُ. وكانتْ حياتُهُ تُذكّرُ الناسَ بأنّ الصدقَ نجاةٌ، وأنّ الزهدَ غنى. وكانَ رجلًا عظيمًا، لكنّهُ ظلّ يرى نفسَهُ عبدًا صغيرًا بينَ يديِ اللهِ."
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "text": "صحيح البخاري — فضائل الأنصار وبيعة الغلمان.",
+              "grade": "صحيح"
+            },
+            {
+              "text": "سيرة ابن هشام — إسلام عمير بن سعد.",
+              "grade": "سيرة مشهورة"
+            },
+            {
+              "text": "الطبقات الكبرى لابن سعد — ترجمة عمير بن سعد.",
+              "grade": "سيرة مشهورة"
+            },
+            {
+              "text": "رجال حول الرسول — خالد محمد خالد، فصل عمير بن سعد، للاستئناس الأدبي.",
+              "grade": "سيرة مشهورة"
+            }
+          ]
+        }
+      }
     }
   ]
 }
