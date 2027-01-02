@@ -1,0 +1,24 @@
+{
+  "stories": [
+    {
+      "id": "musab",
+      "title": "مصعب بن عمير",
+      "subtitle": "الثوب الذي لم يعد يكفي",
+      "cover": "images/musab/cover.svg",
+      "coverAlt": "جبال وبردة مخططة",
+      "status": "قيد الكتابة",
+      "levels": [
+        {
+          "key": "primary",
+          "label": "ابتدائي",
+          "file": "stories/musab-primary.json"
+        },
+        {
+          "key": "secondary",
+          "label": "ثانوي",
+          "file": "stories/musab-secondary.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="رائد المستقبل | عِش الحكاية: مكتبة قصص عربية مجانية للطلاب">
+<title>رائد المستقبل | عِش الحكاية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#/">رائد المستقبل <small>عِش الحكاية</small></a>
+  <div class="tools">
+    <button type="button" id="toc-open" hidden>الفهرس</button>
+    <button type="button" id="smaller" aria-label="تصغير الخط" hidden>أ−</button>
+    <button type="button" id="bigger" aria-label="تكبير الخط" hidden>أ+</button>
+    <button type="button" id="theme" aria-label="الوضع الليلي" aria-pressed="false">☾</button>
+  </div>
+  <div class="progress" id="progress" hidden><i></i></div>
+</header>
+<main id="app" tabindex="-1"><p class="note">جارٍ التحميل…</p></main>
+<dialog id="toc" aria-label="فهرس الفصول">
+  <div class="toc-head"><h2>الفصول</h2><button type="button" id="toc-close">إغلاق</button></div>
+  <ol id="toc-list"></ol>
+</dialog>
+<footer>مكتبة مجانية للطلاب</footer>
+<noscript><p class="note">يحتاج الموقع إلى تفعيل JavaScript.</p></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>
