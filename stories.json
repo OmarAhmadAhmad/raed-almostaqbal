@@ -1,0 +1,39 @@
+{
+  "stories": [
+    {
+      "id": "musab",
+      "title": "مصعب بن عمير",
+      "subtitle": "الثوب الذي لم يعد يكفي",
+      "levels": {
+        "primary": {
+          "label": "المستوى الابتدائي",
+          "chapters": [
+            { "id": "p1", "title": "فتى مكة", "paragraphs": [] },
+            { "id": "p2", "title": "الباب المغلق", "paragraphs": [] },
+            { "id": "p3", "title": "الطريق البعيد", "paragraphs": [] },
+            { "id": "p4", "title": "الحربة والكلمة", "paragraphs": [] },
+            { "id": "p5", "title": "البردة", "paragraphs": [] }
+          ]
+        },
+        "secondary": {
+          "label": "المستوى الثانوي",
+          "chapters": [
+            { "id": "s1", "title": "مائدة لم تُمسّ", "paragraphs": [] },
+            { "id": "s2", "title": "ابن عبد الدار", "paragraphs": [] },
+            { "id": "s3", "title": "ثمن السر", "paragraphs": [] },
+            { "id": "s4", "title": "غربتان", "paragraphs": [] },
+            { "id": "s5", "title": "مدينة تنقسم وتجتمع", "paragraphs": [] },
+            { "id": "s6", "title": "اللواء", "paragraphs": [] },
+            { "id": "s7", "title": "ما قصر عنه الثوب", "paragraphs": [] }
+          ]
+        }
+      },
+      "sources": [
+        { "title": "صحيح البخاري 1276: حديث خباب", "url": "https://dorar.net/h/jeGZsqb2", "grade": "صحيح" },
+        { "title": "صحيح البخاري 1275: خبر عبد الرحمن بن عوف", "url": "https://dorar.net/hadith/sharh/6860", "grade": "صحيح" },
+        { "title": "ترجمة مصعب", "url": "https://sunnah.com/narrator/31696", "grade": "كتب التراجم، وليست بقوة الصحيح" },
+        { "title": "رواية ابن إسحاق في إسلام أسيد وسعد", "url": "https://shamela.ws/book/23708/845", "grade": "سيرة مشهورة، وفي سندها انقطاع" }
+      ]
+    }
+  ]
+}
