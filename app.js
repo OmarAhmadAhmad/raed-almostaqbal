@@ -2,7 +2,7 @@
 const $ = id => document.getElementById(id);
 const app = $('app'), tocBtn = $('toc-btn'), bar = $('progress');
 const LABELS = { primary: 'ابتدائي', secondary: 'ثانوي' };
-let stories = [], current = null, timer = 0, visit = 0;
+let stories = [], filter = 'all', current = null, timer = 0, visit = 0;
 
 /* التخزين قد يكون ممنوعًا في التصفح الخاص */
 const store = {
@@ -89,47 +89,64 @@ addEventListener('keydown', e => { if (e.key === 'Escape') openToc(false); });
 addEventListener('click', e => { if (!e.target.closest('#toc, #toc-btn')) openToc(false); });
 
 function readerTools(on) {
+  $('filter').hidden = on;
   for (const id of ['toc-btn', 'smaller', 'bigger']) $(id).hidden = !on;
   bar.hidden = !on;
 }
 
 const levelsOf = s => Object.keys(LABELS).filter(k => s.levels?.[k]?.chapters?.length);
 
+function frame(image, label) {
+  const fallback = () => el('div', { class: 'placeholder', role: 'img', 'aria-label': label }, '۞');
+  if (!image?.src) return el('figure', {}, fallback());
+  const img = el('img', { src: image.src, alt: image.alt || '', width: 800, height: 500 });
+  const fig = el('figure', {}, img, image.caption ? el('figcaption', {}, image.caption) : null);
+  img.onerror = () => img.replaceWith(fallback());
+  return fig;
+}
+
 function card(story) {
   const cover = el('div', { class: 'cover' });
   if (story.cover) {
-    const img = el('img', { src: story.cover, alt: story.coverAlt || '', loading: 'lazy' });
+    const img = el('img', { src: story.cover, alt: story.coverAlt || '' });
     img.onerror = () => cover.replaceChildren(story.title);
     cover.append(img);
   } else cover.append(story.title);
   const keys = levelsOf(story);
+  const last = store.get('last:' + story.id);
+  const key = filter !== 'all' ? filter : keys.includes(last) ? last : keys[0];
+  const started = store.get(`pos:${story.id}/${key}`);
   return el('article', { class: 'card' }, cover,
     el('div', { class: 'card-body' },
-      el('div', { class: 'badges' }, ...keys.map(k => el('span', { class: k === 'secondary' ? 'badge warm' : 'badge' }, LABELS[k]))),
       el('h2', {}, story.title),
-      el('p', { class: 'summary' }, story.summary || ''),
-      el('div', { class: 'actions' }, ...keys.map(k => el('a', { class: 'btn', href: `#/${story.id}/${k}` },
-        (store.get(`pos:${story.id}/${k}`) ? 'تابع ' : 'افتح ') + LABELS[k])))));
+      el('p', { class: 'summary' }, story.subtitle || ''),
+      el('div', { class: 'badges' }, ...keys.map(k => el('span', { class: k === 'secondary' ? 'badge warm' : 'badge' }, LABELS[k]))),
+      el('div', { class: 'actions' }, el('a', { class: 'btn', href: `#/${story.id}/${key}` },
+        `${started ? 'متابعة' : 'فتح'} (${LABELS[key]})`))));
 }
 
 function showLibrary() {
   document.title = 'رائد المستقبل | عِش الحكاية';
+  for (const b of $('filter').children) b.setAttribute('aria-pressed', String(b.dataset.level === filter));
+  const shown = stories.filter(s => levelsOf(s).length && (filter === 'all' || levelsOf(s).includes(filter)));
   app.replaceChildren(el('div', { class: 'wrap' },
-    el('div', { class: 'intro' }, el('h1', {}, 'المكتبة'), el('p', {}, 'سِيَرٌ تُقرأ حكاياتٍ، بمستويين للطلاب.')),
-    stories.length
-      ? el('div', { class: 'grid' }, ...stories.map(card))
-      : el('p', { class: 'note' }, 'لا توجد قصص بعد.')));
+    el('div', { class: 'intro' }, el('h1', {}, 'المكتبة')),
+    shown.length ? el('div', { class: 'grid' }, ...shown.map(card)) : el('p', { class: 'note' }, 'لا توجد قصص بعد.')));
 }
+for (const b of $('filter').children) b.onclick = () => {
+  filter = b.dataset.level;
+  if (location.hash && location.hash !== '#/') location.hash = '#/';
+  else showLibrary();
+};
 
 function showStory(story, key) {
   const level = story.levels[key];
   document.title = `${story.title} | ${LABELS[key]}`;
+  store.set('last:' + story.id, key);
 
   const sections = level.chapters.map(c => el('section', { 'data-id': c.id },
     el('h2', { 'data-pos': c.id }, c.title),
-    c.image ? el('figure', {},
-      el('img', { src: c.image.src, alt: c.image.alt || '', width: 800, height: 500, loading: 'lazy' }),
-      c.image.caption ? el('figcaption', {}, c.image.caption) : null) : null,
+    frame(c.image, c.title),
     ...(c.paragraphs || []).map((t, i) => el('p', { 'data-pos': `${c.id}:${i}` }, t))));
 
   const items = level.chapters.map(c => {
@@ -137,6 +154,12 @@ function showStory(story, key) {
     b.onclick = () => { openToc(false); goTo({ p: c.id }); };
     return el('li', {}, b);
   });
+
+  const switcher = el('div', { class: 'switch' }, ...levelsOf(story).map(k => {
+    const link = el('a', { href: `#/${story.id}/${k}` }, LABELS[k]);
+    if (k === key) link.setAttribute('aria-current', 'page');
+    return link;
+  }));
 
   const sources = (level.sources || story.sources || []).map(s => el('li', {},
     /^https?:/.test(s.url || '') ? el('a', { href: s.url, target: '_blank', rel: 'noopener' }, s.title) : el('strong', {}, s.title),
@@ -146,12 +169,10 @@ function showStory(story, key) {
   app.replaceChildren(el('div', { class: 'layout' },
     el('nav', { class: 'toc', id: 'toc', 'aria-label': 'فهرس الفصول' }, el('h2', {}, 'الفهرس'), el('ol', {}, ...items)),
     el('article', { class: 'reader' },
-      el('header', { class: 'title' },
-        el('span', { class: 'badge' }, LABELS[key]),
-        el('h1', {}, story.title),
-        el('p', { class: 'muted' }, story.subtitle || '')),
+      el('div', { class: 'nav-row' }, el('a', { href: '#/' }, 'عودة للمكتبة'), switcher),
+      el('header', { class: 'title' }, el('h1', {}, story.title), el('p', { class: 'muted' }, story.subtitle || '')),
       el('div', { class: 'story' }, ...sections),
-      sources.length ? el('aside', { class: 'sources' }, el('h2', {}, 'المراجع ودرجة الثبوت'), el('ul', {}, ...sources)) : null)));
+      sources.length ? el('details', { class: 'sources' }, el('summary', {}, 'المراجع ودرجة الثبوت'), el('ul', {}, ...sources)) : null)));
 }
 
 async function route() {
